@@ -1,0 +1,129 @@
+/* K2 Guide 1 diagram-only comparison, 2026-12-02. The artwork has no beige backing. */
+body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant],
+.diagram-gallery .kawai-diagram[data-variant] {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 896 / 402;
+  margin: 64px auto 0;
+  padding: 0;
+  overflow: hidden;
+  background: #100b08 url("assets/diagram-lp-dark-background.webp") center 58% / cover no-repeat;
+  border: 0;
+  box-shadow: none;
+  isolation: isolate;
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant]::before,
+.diagram-gallery .kawai-diagram[data-variant]::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 2% 8%;
+  pointer-events: none;
+  background: var(--diagram-panel);
+  border: var(--diagram-panel-border, 0);
+  box-shadow: var(--diagram-panel-shadow, none);
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant] .diagram-art,
+.diagram-gallery .kawai-diagram[data-variant] .diagram-art {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant] .diagram-art--mobile,
+.diagram-gallery .kawai-diagram[data-variant] .diagram-art--mobile { display: none; }
+.kawai-diagram[data-variant] .diagram-art text {
+  fill: var(--diagram-text);
+  text-anchor: middle;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-weight: 400;
+  paint-order: stroke fill;
+}
+.kawai-diagram[data-variant] .diagram-kicker {
+  fill: var(--diagram-muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  letter-spacing: 6px;
+}
+.kawai-diagram[data-variant] .diagram-label-jp { font-size: 32px; }
+.kawai-diagram[data-variant] .diagram-label-en {
+  fill: var(--diagram-muted);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+.kawai-diagram[data-variant] .diagram-center { font-size: 23px; }
+.kawai-diagram[data-variant] .diagram-footer { font-size: 20px; letter-spacing: 2px; }
+.kawai-diagram[data-variant] .diagram-ring {
+  fill: var(--diagram-ring-fill, none);
+  stroke: var(--diagram-ring);
+  stroke-width: var(--diagram-ring-width, 2.1px);
+}
+.kawai-diagram[data-variant] .diagram-ring-inner {
+  display: none;
+  fill: none;
+  stroke: var(--diagram-ring);
+  stroke-width: .8px;
+  opacity: .46;
+}
+.kawai-diagram[data-variant] .diagram-center-plate {
+  fill: var(--diagram-center-bg);
+  stroke: var(--diagram-center-border, none);
+  stroke-width: 1px;
+}
+.kawai-diagram[data-variant="a"] {
+  --diagram-panel: rgba(43, 45, 46, .80);
+  --diagram-ring: #c7ae7d;
+  --diagram-text: #f6f0e6;
+  --diagram-muted: #d6c29b;
+  --diagram-center-bg: rgba(18, 19, 20, .95);
+}
+.kawai-diagram[data-variant="b"] {
+  --diagram-panel: rgba(58, 60, 61, .68);
+  --diagram-panel-border: 1px solid rgba(239, 229, 208, .20);
+  --diagram-ring: #e0d2b5;
+  --diagram-ring-width: 1.5px;
+  --diagram-text: #fff9ef;
+  --diagram-muted: #e7d9be;
+  --diagram-center-bg: rgba(46, 48, 49, .94);
+}
+.kawai-diagram[data-variant="c"] {
+  --diagram-panel: rgba(28, 31, 33, .88);
+  --diagram-panel-border: 1px solid rgba(194, 165, 112, .42);
+  --diagram-panel-shadow: inset 0 0 0 6px rgba(13, 14, 15, .13);
+  --diagram-ring: #cfb580;
+  --diagram-ring-width: 2.5px;
+  --diagram-ring-fill: rgba(214, 177, 107, .035);
+  --diagram-text: #fff5e7;
+  --diagram-muted: #d6bd8b;
+  --diagram-center-bg: rgba(11, 13, 14, .96);
+  --diagram-center-border: rgba(213, 179, 115, .65);
+}
+.kawai-diagram[data-variant="c"] .diagram-ring-inner { display: block; }
+@media (max-width: 620px) {
+  body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant],
+  .diagram-gallery .kawai-diagram[data-variant] {
+    aspect-ratio: 360 / 420;
+    margin-top: 38px;
+    padding: 0;
+    background-image: url("assets/diagram-lp-dark-background-mobile.webp");
+    background-position: center 54%;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant]::before,
+  .diagram-gallery .kawai-diagram[data-variant]::before { inset: 3% 4%; }
+  body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant] .diagram-art--desktop,
+  .diagram-gallery .kawai-diagram[data-variant] .diagram-art--desktop { display: none; }
+  body.heading-i.layout-study.layout-a .article .kawai-diagram[data-variant] .diagram-art--mobile,
+  .diagram-gallery .kawai-diagram[data-variant] .diagram-art--mobile { display: block; }
+  .kawai-diagram[data-variant] .diagram-kicker { font-size: 14px; letter-spacing: 4px; }
+  .kawai-diagram[data-variant] .diagram-label-jp { font-size: 26px; }
+  .kawai-diagram[data-variant] .diagram-label-en { font-size: 11px; letter-spacing: 2px; }
+  .kawai-diagram[data-variant] .diagram-center { font-size: 19px; }
+  .kawai-diagram[data-variant] .diagram-footer { font-size: 16px; letter-spacing: 1px; }
+}
