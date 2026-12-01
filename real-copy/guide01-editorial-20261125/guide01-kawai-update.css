@@ -76,9 +76,9 @@ body.heading-i.layout-study.layout-a .article .kawai-diagram {
   margin: 64px auto 0;
   padding: 16px;
   overflow: hidden;
-  background: #f5ebdb url("assets/diagram-paper-20261202.jpg") center / cover no-repeat;
-  border: 1px solid rgba(144, 111, 67, .2);
-  box-shadow: 0 12px 32px rgba(58, 40, 22, .07);
+  background: #100b08 url("assets/diagram-lp-dark-background.webp") center 58% / cover no-repeat;
+  border: 0;
+  box-shadow: none;
 }
 body.heading-i.layout-study.layout-a .article .kawai-diagram img {
   display: block;
@@ -90,7 +90,8 @@ body.heading-i.layout-study.layout-a .article .kawai-diagram img {
   max-width: calc(100% - 32px);
   height: calc(100% - 32px);
   object-fit: contain;
-  mix-blend-mode: multiply;
+  mix-blend-mode: normal;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .36);
 }
 body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation {
   margin: 38px auto 0;
@@ -114,8 +115,9 @@ body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation
     display: block;
     aspect-ratio: auto;
     margin-top: 38px;
-    padding: 7px;
-    box-shadow: 0 7px 18px rgba(58, 40, 22, .06);
+    padding: 12px;
+    background-image: url("assets/diagram-lp-dark-background-mobile.webp");
+    background-position: center 58%;
   }
   body.heading-i.layout-study.layout-a .article .kawai-diagram img {
     position: static;
