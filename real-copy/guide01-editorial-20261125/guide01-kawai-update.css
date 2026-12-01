@@ -1,0 +1,75 @@
+/* Kawai-approved Guide 1 image placements, 2026-12-02. */
+body.heading-i.layout-study.layout-a .article .kawai-photo {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid rgba(135, 108, 71, .26);
+  background: #ece5d9;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
+  filter: none;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--family {
+  width: 100%;
+  max-width: none;
+  margin: 36px 0 0;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
+  width: min(100%, 900px);
+  margin: 0 auto 64px;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+  width: 100%;
+  margin: 36px 0 46px;
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram {
+  display: block;
+  box-sizing: border-box;
+  width: min(100%, 720px);
+  margin: 64px auto 0;
+  padding: clamp(10px, 2.2vw, 20px);
+  background: #f5ebdb url("assets/diagram-paper-20261202.jpg") center / cover no-repeat;
+  border: 1px solid rgba(144, 111, 67, .2);
+  box-shadow: 0 12px 32px rgba(58, 40, 22, .07);
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation {
+  margin: 38px auto 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  text-align: left;
+}
+@media (max-width: 620px) {
+  body.heading-i.layout-study.layout-a .article .kawai-photo--family {
+    margin-top: 25px;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
+    margin-bottom: 36px;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+    margin: 25px 0 30px;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-diagram {
+    margin-top: 38px;
+    padding: 7px;
+    box-shadow: 0 7px 18px rgba(58, 40, 22, .06);
+  }
+  body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation {
+    margin-top: 26px;
+  }
+}
