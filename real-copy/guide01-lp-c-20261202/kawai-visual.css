@@ -1,0 +1,162 @@
+@charset "UTF-8";
+
+/* Kawai review: keep the reading flow continuous, with photographs alternating
+   beside short passages instead of becoming full-width chapter stops. */
+body.heading-i.layout-study.layout-a .article .opening-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 46px);
+}
+
+body.heading-i.layout-study.layout-a .article .opening-copy {
+  padding-top: 0;
+}
+
+body.heading-i.layout-study.layout-a .article .opening-photo {
+  width: 100%;
+  margin: 0;
+}
+
+body.heading-i.layout-study.layout-a .article .editorial-spread {
+  display: grid;
+  align-items: center;
+  column-gap: clamp(28px, 4vw, 44px);
+  margin: 30px 0 32px;
+}
+
+body.heading-i.layout-study.layout-a .article .editorial-spread--image-left {
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+}
+
+body.heading-i.layout-study.layout-a .article .editorial-spread--image-right {
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+}
+
+body.heading-i.layout-study.layout-a .article .editorial-spread .reading-column {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+body.heading-i.layout-study.layout-a .article .editorial-spread .photo,
+body.heading-i.layout-study.layout-a .article .editorial-spread .kawai-diagram,
+body.heading-i.layout-study.layout-a .article .opening-grid .photo {
+  width: 100%;
+  margin: 0;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-photo.editorial-photo--filled,
+body.heading-i.layout-study.layout-a .article .future-spread .editorial-photo--filled {
+  aspect-ratio: 1.5;
+  max-height: 340px;
+  border: 1px solid rgba(138, 111, 73, .24);
+}
+
+body.heading-i.layout-study.layout-a .article .opening-grid .kawai-photo--family {
+  aspect-ratio: 1.72;
+  max-height: 320px;
+}
+
+body.heading-i.layout-study.layout-a .article .change-spread .kawai-photo--consultation {
+  aspect-ratio: 1.37;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-photo img,
+body.heading-i.layout-study.layout-a .article .future-spread .editorial-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+  filter: none;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-photo--family img {
+  object-position: center 49%;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur img {
+  object-position: center 50%;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation img {
+  object-position: center 48%;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-diagram {
+  border: 0;
+  background: transparent;
+}
+
+body.heading-i.layout-study.layout-a .article .kawai-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+  filter: saturate(.87) contrast(.98);
+}
+
+body.heading-i.layout-study.layout-a .article .chapter > .chapter-continuation {
+  width: 100%;
+  max-width: none;
+  margin: 21px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  text-align: left;
+}
+
+body.heading-i.layout-study.layout-a .article .chapter > .chapter-continuation p {
+  margin: 0;
+  color: #322a22;
+  font-size: 17px;
+  line-height: 2.05;
+  font-weight: 400;
+  letter-spacing: .005em;
+}
+
+@media (max-width: 900px) {
+  body.heading-i.layout-study.layout-a .article .opening-grid,
+  body.heading-i.layout-study.layout-a .article .editorial-spread {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  body.heading-i.layout-study.layout-a .article .opening-grid {
+    gap: 20px;
+  }
+
+  body.heading-i.layout-study.layout-a .article .editorial-spread {
+    row-gap: 18px;
+    margin: 22px 0 25px;
+  }
+
+  body.heading-i.layout-study.layout-a .article .kawai-photo.editorial-photo--filled,
+  body.heading-i.layout-study.layout-a .article .future-spread .editorial-photo--filled {
+    max-height: none;
+  }
+}
+
+@media (max-width: 620px) {
+  body.heading-i.layout-study.layout-a .article .opening-grid .kawai-photo--family {
+    aspect-ratio: 1.6;
+  }
+
+  body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
+    aspect-ratio: 1.5;
+  }
+
+  body.heading-i.layout-study.layout-a .article .change-spread .kawai-photo--consultation {
+    aspect-ratio: 1.37;
+  }
+
+  body.heading-i.layout-study.layout-a .article .chapter > .chapter-continuation {
+    margin-top: 19px;
+  }
+
+  body.heading-i.layout-study.layout-a .article .chapter > .chapter-continuation p {
+    font-size: 16px;
+    line-height: 2;
+  }
+}
