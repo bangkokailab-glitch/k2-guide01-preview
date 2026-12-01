@@ -4,7 +4,7 @@ body.heading-i.layout-study.layout-a .article .kawai-photo {
   position: relative;
   box-sizing: border-box;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1672 / 941;
   overflow: hidden;
   border: 1px solid rgba(135, 108, 71, .26);
   background: #ece5d9;
@@ -40,27 +40,43 @@ body.heading-i.layout-study.layout-a .article .kawai-photo-backdrop {
   background-size: cover;
 }
 body.heading-i.layout-study.layout-a .article .kawai-photo--family {
-  --kawai-photo-image: url("assets/family-lake-4x3-extension.jpg");
+  --kawai-photo-image: url("assets/family-lake-kawai.jpg");
   width: 100%;
   max-width: none;
   margin: 36px 0 0;
 }
-body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
-  --kawai-photo-image: url("assets/entrepreneur-4x3-extension.jpg");
-  width: 100%;
-  margin: 0 auto 64px;
-}
-body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
-  --kawai-photo-image: url("assets/consultation-kawai.jpg");
-  width: 100%;
-  margin: 36px 0 46px;
-}
-body.heading-i.layout-study.layout-a .article .kawai-photo--consultation img {
+body.heading-i.layout-study.layout-a .article .kawai-photo--family img {
   top: 0;
   height: 100%;
   transform: none;
   -webkit-mask-image: none;
   mask-image: none;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
+  --kawai-photo-image: url("assets/entrepreneur-16x9-extension.jpg");
+  width: 100%;
+  margin: 0 auto 64px;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+  --kawai-photo-image: url("assets/consultation-16x9-extension.jpg");
+  width: 100%;
+  margin: 36px 0 46px;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur .kawai-photo-backdrop,
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation .kawai-photo-backdrop {
+  filter: blur(5px);
+  transform: scale(1.02);
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur img,
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation img {
+  top: 0;
+  left: 50%;
+  width: auto;
+  height: 100%;
+  max-width: none;
+  transform: translateX(-50%);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
 }
 body.heading-i.layout-study.layout-a .article .kawai-photo--future {
   --kawai-photo-image: url("assets/future-life-4x3-extension.jpg");
