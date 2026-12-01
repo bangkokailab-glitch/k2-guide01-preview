@@ -7,6 +7,11 @@ body.heading-i.layout-study.layout-a .article .kawai-photo {
   border: 1px solid rgba(135, 108, 71, .26);
   background: #ece5d9;
 }
+body.heading-i.layout-study.layout-a .article .photo.kawai-photo::before,
+body.heading-i.layout-study.layout-a .article .photo.kawai-photo::after {
+  content: none !important;
+  display: none !important;
+}
 body.heading-i.layout-study.layout-a .article .kawai-photo img {
   display: block;
   width: 100%;
