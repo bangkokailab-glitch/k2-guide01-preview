@@ -115,7 +115,7 @@ body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation
     display: block;
     aspect-ratio: auto;
     margin-top: 38px;
-    padding: 12px;
+    padding: 24px 8px;
     background-image: url("assets/diagram-lp-dark-background-mobile.webp");
     background-position: center 58%;
   }
