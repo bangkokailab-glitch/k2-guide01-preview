@@ -146,3 +146,22 @@ body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation
     margin-top: 26px;
   }
 }
+
+/* Show the K2-supplied consultation photo in its original 4:3 frame. */
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+  aspect-ratio: 4 / 3;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation .kawai-photo-backdrop {
+  display: none;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation img {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transform: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}

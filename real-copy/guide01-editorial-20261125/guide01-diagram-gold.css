@@ -110,3 +110,23 @@ body.heading-i.layout-study.layout-a .article .kawai-diagram[data-gold-variant] 
   .kawai-diagram[data-gold-variant] .diagram-center { font-size: 19px; }
   .kawai-diagram[data-gold-variant] .diagram-footer { font-size: 16px; letter-spacing: 1px; }
 }
+
+/* Selected A: match the height of editorial photos, including narrow screens. */
+body.heading-i.layout-study.layout-a .article .kawai-diagram[data-gold-variant="a"],
+.diagram-gallery .kawai-diagram[data-gold-variant="a"] {
+  aspect-ratio: 1672 / 941;
+  --diagram-wash: linear-gradient(135deg, rgba(17,15,12,.66), rgba(28,20,10,.68));
+}
+@media (max-width: 620px) {
+  body.heading-i.layout-study.layout-a .article .kawai-diagram[data-gold-variant="a"],
+  .diagram-gallery .kawai-diagram[data-gold-variant="a"] {
+    aspect-ratio: 1672 / 941;
+    background-image: var(--diagram-wash), url("assets/diagram-lp-dark-background.webp");
+    background-position: center, center 58%;
+  }
+  .kawai-diagram[data-gold-variant="a"] .diagram-jp { font-size: 19px; }
+  .kawai-diagram[data-gold-variant="a"] .diagram-en { font-size: 9px; letter-spacing: 1.4px; }
+  .kawai-diagram[data-gold-variant="a"] .diagram-center { font-size: 15px; }
+  .kawai-diagram[data-gold-variant="a"] .diagram-footer { font-size: 13px; letter-spacing: .6px; }
+  .kawai-diagram[data-gold-variant="a"] .diagram-ring { stroke-width: 1.6px; }
+}
