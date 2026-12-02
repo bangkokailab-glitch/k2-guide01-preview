@@ -200,13 +200,13 @@ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-
 }
 body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
  background:url("assets/k2-emblem-watermark.svg") center/ min(78vw,640px) auto no-repeat !important;
- opacity:.22;
+ opacity:.11;
 }
 body.reference-a #top .article :is(#section-02,#section-04)::after {
  background-position:center !important;
  background-size:cover !important;
  background-repeat:no-repeat !important;
- opacity:.13;
+ opacity:.08;
  animation:k2-office-drift 26s ease-in-out infinite alternate;
 }
 body.reference-a #top .article #section-02::after {
