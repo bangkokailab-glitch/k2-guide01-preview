@@ -304,3 +304,6 @@ body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper
  body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-advisers { width:64%; }
  body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-wide { margin:38px 0 26px; }
 }
+
+/* Keep all four family members within the existing portrait frame. */
+body.reference-a.heading-clear #top .article #section-01 .paper-portrait img { object-position:50% center; }
