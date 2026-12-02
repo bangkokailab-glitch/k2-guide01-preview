@@ -199,21 +199,21 @@ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-
  border:0 !important;
 }
 body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
- background:url("assets/k2-emblem-watermark.svg") center/ min(39vw,320px) auto no-repeat !important;
+ background:url("assets/k2-wordmark-watermark-20261203.svg") center/ min(78vw,640px) auto no-repeat !important;
  opacity:.11;
 }
 body.reference-a #top .article :is(#section-02,#section-04)::after {
  background-position:center !important;
  background-size:cover !important;
  background-repeat:no-repeat !important;
- opacity:.05;
+ opacity:1;
  animation:k2-office-drift 26s ease-in-out infinite alternate;
 }
 body.reference-a #top .article #section-02::after {
- background-image:url("assets/guide-office-background.webp") !important;
+ background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-office-background.webp") !important;
 }
 body.reference-a #top .article #section-04::after {
- background-image:url("assets/guide-office-background.webp") !important;
+ background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-office-background.webp") !important;
  animation-delay:-13s;
 }
 @keyframes k2-office-drift {
@@ -283,4 +283,24 @@ body.reference-a.heading-clear #top .article :is(#section-01,#section-02,#sectio
 body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-statement {
  width:100%;
  max-width:800px;
+}
+
+/* Six medium headings share an understated gold underline below the words. */
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading {
+ display:block; position:relative; margin:0 0 22px; padding:0; border:0;
+ line-height:0; font-size:0; font-weight:400; background:none; text-align:left;
+}
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading::before,
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading::after { content:none; display:none; }
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading img {
+ display:block; width:100%; height:auto; margin:0; padding:0;
+}
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-narrow { width:100%; max-width:320px; }
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-advisers { max-width:330px; }
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) p + .paper-subheading { margin-top:30px; }
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-wide { width:100%; max-width:700px; margin:55px 0 32px; }
+@media(max-width:700px) {
+ body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-narrow { width:65%; margin-bottom:20px; }
+ body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-advisers { width:64%; }
+ body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-subheading-wide { margin:38px 0 26px; }
 }
