@@ -199,8 +199,8 @@ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-
  border:0 !important;
 }
 body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
- background:url("assets/header-logo.svg") center/ min(72vw,800px) auto no-repeat !important;
- opacity:.065;
+ background:url("assets/k2-emblem-watermark.svg") center/ min(78vw,640px) auto no-repeat !important;
+ opacity:.22;
 }
 body.reference-a #top .article :is(#section-02,#section-04)::after {
  background-position:center !important;
@@ -210,10 +210,10 @@ body.reference-a #top .article :is(#section-02,#section-04)::after {
  animation:k2-office-drift 26s ease-in-out infinite alternate;
 }
 body.reference-a #top .article #section-02::after {
- background-image:url("assets/g1-hero-option-b-private-office-20261127.jpg") !important;
+ background-image:url("assets/guide-office-background.webp") !important;
 }
 body.reference-a #top .article #section-04::after {
- background-image:url("assets/g1-hero-option-a-private-dialogue-20261127.jpg") !important;
+ background-image:url("assets/guide-office-background.webp") !important;
  animation-delay:-13s;
 }
 @keyframes k2-office-drift {
