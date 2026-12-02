@@ -267,3 +267,106 @@ body.business-journal.magazine-intro .article #section-03 .case-three .case-head
   body.business-journal.magazine-intro .article #section-03 .case-grid .case-heading { width:100% !important; padding:0 !important; border:0 !important; order:1 !important; }
   body.business-journal.magazine-intro .article #section-03 .case-grid .case-photo { width:100% !important; order:2 !important; aspect-ratio:1.45 !important; }
 }
+
+/* The journal page is one uninterrupted sheet, including the side gutters. */
+body.business-journal,
+body.business-journal .site,
+body.business-journal main { background-color:var(--journal-paper) !important; }
+body.business-journal .site { width:100% !important; max-width:none !important; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article {
+  background:var(--journal-paper) !important;
+  box-shadow:none !important;
+}
+body.business-journal .hero {
+  background:linear-gradient(90deg,rgba(11,7,4,.55),rgba(11,7,4,.28)),url("assets/guide-office-background.webp") center/cover no-repeat !important;
+}
+
+/* Cover-like chapter openings: a large folio and a photograph close to the title. */
+@media(min-width:621px) {
+  body.business-journal .article .chapter-one::after {
+    left:0 !important; right:auto !important; top:88px !important;
+    color:#a89760 !important; font-size:100px !important;
+  }
+  body.business-journal.magazine-intro .article #section-01 > .chapter-heading h2::before {
+    width:calc(100% - 130px) !important; margin-left:130px !important;
+    padding-bottom:13px !important; margin-bottom:36px !important;
+  }
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article #section-01 > .chapter-heading h2::before {
+    margin-left:130px !important; width:calc(100% - 130px) !important;
+  }
+  body.business-journal.magazine-intro .article #section-02::before {
+    content:"02"; position:absolute; top:61px; right:0;
+    color:#a89760; font:italic 116px/.9 Georgia,serif;
+  }
+  body.business-journal.magazine-intro .article #section-02 { position:relative; }
+  body.business-journal.magazine-intro .article #section-01 > .chapter-heading,
+  body.business-journal.magazine-intro .article #section-02 > .chapter-heading { margin-bottom:-135px !important; }
+  body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .chapter-heading h2 span {
+    max-width:none !important; line-height:1.17 !important;
+    text-shadow:0 0 3px #fbf8f1,0 0 14px #fbf8f1,0 0 28px #fbf8f1 !important;
+  }
+  body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .chapter-heading h2 span::after { content:"。"; }
+  body.business-journal.magazine-intro .article #section-01 .magazine-spread--lead .magazine-photo,
+  body.business-journal.magazine-intro .article #section-02 .magazine-spread--founder .magazine-photo {
+    grid-column:5/13 !important; aspect-ratio:1.12 !important;
+  }
+  body.business-journal.magazine-intro .article #section-01 .magazine-spread--lead .magazine-copy,
+  body.business-journal.magazine-intro .article #section-02 .magazine-spread--founder .magazine-copy {
+    grid-column:1/5 !important; align-self:center !important;
+    padding:165px 20px 0 0 !important;
+  }
+  body.business-journal .article .magazine-spread--lead,
+  body.business-journal .article .magazine-spread--founder { align-items:center !important; }
+  body.business-journal .article .magazine-photo--family img { object-position:50% center !important; }
+}
+
+body.business-journal .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p {
+  font-size:18px !important; line-height:1.87 !important;
+}
+
+/* Keep the supplied next-guide invitation as a full photograph-backed section. */
+body.business-journal .next-section {
+  display:flex !important; align-items:center !important; justify-content:center !important;
+  width:100% !important; max-width:none !important; min-height:600px !important;
+  margin:0 !important; padding:100px 24px !important;
+  background:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/next-office.webp") center/cover no-repeat !important;
+  color:#fff9ed !important; text-align:center !important;
+}
+body.business-journal .next-inner {
+  width:min(1000px,100%) !important; max-width:1000px !important;
+  margin:0 auto !important; padding:0 !important; border:0 !important;
+}
+body.business-journal .next-kicker {
+  margin:0 0 30px !important; color:#f3e6cf !important;
+  font:11px/1.5 Georgia,serif !important; letter-spacing:.25em !important;
+}
+body.business-journal .next-section h2 {
+  max-width:none !important; margin:0 !important; color:#fff9ed !important;
+  font:400 clamp(28px,2.55vw,40px)/1.8 "Hiragino Mincho ProN","Yu Mincho",serif !important;
+  letter-spacing:.045em !important; text-align:center !important;
+}
+body.business-journal .next-description {
+  max-width:760px !important; margin:22px auto 0 !important;
+  color:#fff9ed !important; font:400 17px/1.9 "Hiragino Mincho ProN","Yu Mincho",serif !important;
+  text-align:center !important;
+}
+body.business-journal .next-button {
+  display:inline-flex !important; align-items:center !important; justify-content:center !important;
+  width:auto !important; min-width:310px !important; max-width:100% !important; min-height:62px !important;
+  margin:42px auto 0 !important; padding:18px 30px !important;
+  border:1px solid #f1e6d5 !important; background:#f1e6d5 !important; color:#3d3023 !important;
+  font:15px/1.3 "Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif !important;
+  letter-spacing:.08em !important; text-align:center !important;
+}
+@media(max-width:620px) {
+  body.business-journal .article .chapter-one::after { top:65px !important; }
+  body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .chapter-heading h2 span {
+    display:block !important; width:100% !important; max-width:none !important;
+  }
+  body.business-journal .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p { font-size:16px !important; }
+  body.business-journal .next-section { min-height:490px !important; padding:76px 20px !important; }
+  body.business-journal .next-kicker { font-size:9px !important; margin-bottom:24px !important; }
+  body.business-journal .next-section h2 { font-size:clamp(20px,5.5vw,27px) !important; line-height:1.9 !important; }
+  body.business-journal .next-description { font-size:16px !important; }
+  body.business-journal .next-button { width:100% !important; min-width:0 !important; max-width:320px !important; min-height:58px !important; margin-top:33px !important; padding:17px 20px !important; }
+}
