@@ -338,18 +338,15 @@ body.reference-a.heading-clear #top .article #section-01 .paper-portrait img { o
  body.reference-a.heading-clear #top .article #section-01 .paper-diagram-branded img {
   max-width:none;
  }
- /* Fit the full library scene within the fixed mobile backdrop. */
- body.reference-a.heading-clear #top .article #section-02::after {
-  background-color:#281c14 !important;
-  background-size:100% 100%,contain !important;
-  background-position:center,center !important;
-  /* The source is 1672 × 941: keep its full width and soften only the joins. */
-  mask-image:linear-gradient(to bottom,
-   transparent calc(50% - 28.14vw),
-   #000 calc(50% - 24vw),
-   #000 calc(50% + 24vw),
-   transparent calc(50% + 28.14vw));
-  animation:none;
+ /* A portrait library photograph fills the mobile screen in both chapters. */
+ body.reference-a.heading-clear #top .article :is(#section-02,#section-04)::after {
+  background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-background-library-mobile-20261203.jpg") !important;
+  background-size:cover !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+  -webkit-mask-image:none !important;
+  mask-image:none !important;
+  animation:none !important;
   transform:none !important;
  }
 }
