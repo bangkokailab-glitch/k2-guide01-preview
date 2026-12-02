@@ -317,3 +317,13 @@ body.reference-a.heading-clear #top .article #section-01 .paper-portrait img { o
   background-position:right center !important;
  }
 }
+
+/* First viewport: reserve 118px header, 40px chapter gap, 198px title and 24px breathing room. */
+@media (min-width:701px) {
+ body.reference-a.heading-clear #top .hero {
+  height:clamp(280px,calc(100svh - 380px),565px) !important;
+ }
+ body.reference-a.heading-clear #top .article #section-01 {
+  padding-top:40px !important;
+ }
+}
