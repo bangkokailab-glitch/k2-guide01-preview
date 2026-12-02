@@ -206,7 +206,7 @@ body.reference-a #top .article :is(#section-02,#section-04)::after {
  background-position:center !important;
  background-size:cover !important;
  background-repeat:no-repeat !important;
- opacity:.08;
+ opacity:.05;
  animation:k2-office-drift 26s ease-in-out infinite alternate;
 }
 body.reference-a #top .article #section-02::after {
