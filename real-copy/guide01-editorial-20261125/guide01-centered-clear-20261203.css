@@ -272,3 +272,9 @@ body.reference-a.heading-clear #top .article #section-02 .paper-opener .paper-po
  body.reference-a.heading-clear #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title { margin-bottom:26px !important; }
  body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-opener .paper-portrait { height:auto; }
 }
+
+/* Chapter numeral and title share one centered row; original desktop type size retained. */
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title {
+ width:100% !important;
+ max-width:800px !important;
+}
