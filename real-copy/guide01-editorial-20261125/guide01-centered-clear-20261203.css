@@ -210,10 +210,10 @@ body.reference-a #top .article :is(#section-02,#section-04)::after {
  animation:k2-office-drift 26s ease-in-out infinite alternate;
 }
 body.reference-a #top .article #section-02::after {
- background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/g1-hero-option-c-family-study-20261127.jpg") !important;
+ background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-background-study-20261203-b.jpg") !important;
 }
 body.reference-a #top .article #section-04::after {
- background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/g1-hero-option-c-family-study-20261127.jpg") !important;
+ background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-background-study-20261203-b.jpg") !important;
  animation-delay:-13s;
 }
 @keyframes k2-office-drift {
