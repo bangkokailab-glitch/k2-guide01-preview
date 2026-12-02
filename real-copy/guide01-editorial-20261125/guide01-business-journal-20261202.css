@@ -1,0 +1,269 @@
+@charset "UTF-8";
+
+/* Guide 01, reference-inspired business journal. Header and footer use the existing styles. */
+body.business-journal { --journal-ink:#242019; --journal-gold:#a58d50; --journal-rule:#b9a576; --journal-paper:#fbf8f1; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article {
+  width:min(980px,100%) !important; max-width:980px !important;
+  margin-inline:auto !important; padding:0 42px !important;
+  background:var(--journal-paper) !important; box-shadow:0 24px 80px #100b0755 !important;
+  overflow:hidden;
+}
+body.business-journal .article .chapter { width:100% !important; max-width:none !important; margin:0 !important; transform:none !important; border:0 !important; padding:68px 0 80px !important; color:var(--journal-ink); }
+body.business-journal .article .chapter + .chapter { border-top:1px solid var(--journal-rule) !important; }
+body.business-journal .article .chapter-one { position:relative; padding-top:96px !important; }
+body.business-journal .article .chapter-one::before {
+  content:"K2 FAMILY OFFICE  —  GUIDE 01"; position:absolute; left:0; right:0; top:30px;
+  padding-bottom:18px; border-bottom:1px solid var(--journal-rule);
+  color:#403628; font:700 13px/1.2 Georgia,serif; letter-spacing:.22em;
+}
+body.business-journal .article .chapter-one::after {
+  content:"01"; position:absolute; right:8px; top:58px; z-index:0;
+  color:#b3a06b; font:italic 148px/.8 Georgia,serif; letter-spacing:-.08em;
+}
+body.business-journal .article .chapter > .chapter-heading { position:relative; z-index:2; width:100% !important; max-width:none !important; margin:0 0 35px !important; text-align:left !important; transform:none !important; }
+body.business-journal .article .chapter > .chapter-heading::before,
+body.business-journal .article .chapter > .chapter-heading::after { display:none !important; content:none !important; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article .chapter > .chapter-heading h2 {
+  display:block !important; width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important;
+  border:0 !important; background:none !important; color:#171611 !important;
+  font:400 clamp(48px,5.1vw,68px)/1.19 "Hiragino Mincho ProN","Yu Mincho",serif !important;
+  letter-spacing:.035em !important; text-align:left !important; text-wrap:balance;
+}
+body.business-journal.magazine-intro .article .chapter > .chapter-heading h2::before {
+  content:"" !important; display:block !important; position:static !important;
+  width:100% !important; height:auto !important; margin:0 0 32px !important;
+  padding:0 0 18px !important; border-bottom:1px solid var(--journal-rule) !important;
+  background:none !important; color:#363028 !important;
+  font:700 14px/1.3 Georgia,serif !important; letter-spacing:.23em !important; opacity:1 !important;
+}
+body.business-journal .article #section-01 > .chapter-heading h2::before { content:"01  /  THE WHOLE PICTURE" !important; }
+body.business-journal .article #section-02 > .chapter-heading h2::before { content:"02  /  FOR ENTREPRENEURS" !important; }
+body.business-journal .article #section-03 > .chapter-heading h2::before { content:"03  /  THREE TURNING POINTS" !important; }
+body.business-journal .article #section-04 > .chapter-heading h2::before { content:"04  /  THE DESIGN" !important; }
+body.business-journal .article #section-05 > .chapter-heading h2::before { content:"05  /  LIFE BEYOND WEALTH" !important; }
+body.business-journal.magazine-intro .article .chapter > .chapter-heading h2::after { display:none !important; content:none !important; }
+body.business-journal .article #section-01 > .chapter-heading { width:60% !important; margin-bottom:-78px !important; }
+body.business-journal .article #section-01 > .chapter-heading h2::before { margin-bottom:55px !important; }
+body.business-journal .article #section-01 > .chapter-heading h2 span { display:block; max-width:6em; text-shadow:0 1px 15px #fbf8f1,0 1px 4px #fbf8f1; }
+body.business-journal .article #section-02 > .chapter-heading { width:63% !important; margin-bottom:-42px !important; }
+body.business-journal .article #section-02 > .chapter-heading h2::before { margin-bottom:54px !important; }
+body.business-journal .article #section-02 > .chapter-heading h2 span { display:block; max-width:5.6em; text-shadow:0 1px 15px #fbf8f1,0 1px 4px #fbf8f1; }
+body.business-journal .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p {
+  color:#29241e !important; font-family:"Hiragino Mincho ProN","Yu Mincho",serif !important;
+  font-size:17px !important; font-weight:400 !important; line-height:1.88 !important;
+  letter-spacing:.02em !important;
+}
+body.business-journal .article .magazine-copy { min-width:0 !important; padding:0 !important; }
+body.business-journal .article .magazine-copy p { margin:0 !important; }
+body.business-journal .article .magazine-spread,
+body.business-journal .article .magazine-montage { width:100% !important; max-width:none !important; margin-inline:0 !important; }
+body.business-journal .article .magazine-spread--lead { align-items:end !important; margin-bottom:75px !important; }
+body.business-journal .article .magazine-spread--lead .magazine-copy { grid-column:1/5 !important; grid-row:1 !important; padding:0 22px 18px 0 !important; }
+body.business-journal .article .magazine-photo--family { grid-column:5/13 !important; grid-row:1 !important; aspect-ratio:1.25 !important; }
+body.business-journal .article .magazine-photo--family img { height:100% !important; object-fit:cover !important; object-position:53% center !important; }
+body.business-journal .article .magazine-spread--origin { align-items:center !important; margin-bottom:74px !important; }
+body.business-journal .article .magazine-spread--origin .magazine-photo { grid-column:1/8 !important; aspect-ratio:1.28 !important; }
+body.business-journal .article .magazine-spread--origin .magazine-copy { grid-column:8/13 !important; padding:0 0 0 22px !important; border-left:1px solid var(--journal-rule); }
+body.business-journal .article .magazine-montage { gap:34px 24px !important; margin-bottom:65px !important; }
+body.business-journal .article .magazine-montage .magazine-copy--context { grid-column:1/13 !important; grid-row:1 !important; max-width:none !important; padding:22px 0 0 !important; border-top:1px solid var(--journal-rule) !important; }
+body.business-journal .article .magazine-montage .magazine-photo--planning { grid-column:1/7 !important; grid-row:2 !important; aspect-ratio:1.4 !important; }
+body.business-journal .article .magazine-montage .magazine-photo--generation { grid-column:7/13 !important; grid-row:2 !important; height:100% !important; aspect-ratio:1.4 !important; }
+body.business-journal .article .magazine-montage .magazine-copy--legacy { grid-column:1/13 !important; grid-row:3 !important; padding:0 !important; border:0 !important; }
+body.business-journal .article #section-01 > .kawai-diagram[data-gold-variant] { width:100% !important; max-width:none !important; margin:55px 0 0 !important; aspect-ratio:896/504 !important; }
+body.business-journal .article #section-01 > .kawai-diagram[data-gold-variant] .diagram-art--desktop { width:100% !important; height:100% !important; }
+body.business-journal .article #section-01 > .chapter-continuation { width:100% !important; max-width:none !important; margin:48px 0 0 !important; padding-top:26px !important; border-top:1px solid var(--journal-rule) !important; }
+body.business-journal .article #section-01 > .chapter-continuation p { max-width:none !important; }
+body.business-journal .article .magazine-spread--founder { align-items:end !important; margin-bottom:68px !important; }
+body.business-journal .article .magazine-spread--founder .magazine-photo { grid-column:5/13 !important; grid-row:1 !important; aspect-ratio:1.23 !important; }
+body.business-journal .article .magazine-spread--founder .magazine-photo img { height:100% !important; object-fit:cover !important; object-position:55% center !important; }
+body.business-journal .article .magazine-spread--founder .magazine-copy { grid-column:1/5 !important; grid-row:1 !important; padding:0 22px 0 0 !important; }
+body.business-journal .article .magazine-spread--school { align-items:center !important; margin-bottom:64px !important; }
+body.business-journal .article .magazine-spread--school .magazine-copy { grid-column:1/6 !important; grid-row:1 !important; }
+body.business-journal .article .magazine-spread--school .magazine-photo { grid-column:6/13 !important; grid-row:1 !important; aspect-ratio:1.55 !important; }
+body.business-journal .article .magazine-spread--advisers { align-items:center !important; margin-bottom:64px !important; }
+body.business-journal .article .magazine-spread--advisers .magazine-photo { grid-column:1/8 !important; grid-row:1 !important; aspect-ratio:1.48 !important; }
+body.business-journal .article .magazine-spread--advisers .magazine-copy { grid-column:8/13 !important; grid-row:1 !important; padding-left:20px !important; border-left:1px solid var(--journal-rule); }
+body.business-journal .article .magazine-text-columns--advice { width:100% !important; max-width:none !important; gap:44px !important; margin:0 0 60px !important; }
+body.business-journal .article #section-02 > .editorial-continuation { width:100% !important; max-width:none !important; margin:0 !important; padding:24px 0 0 !important; border-top:1px solid var(--journal-rule) !important; }
+body.business-journal .article #section-02 > .editorial-continuation p { max-width:none !important; }
+body.business-journal .article #section-03 > .chapter-heading,
+body.business-journal .article #section-03 > .chapter-intro { width:100% !important; max-width:none !important; margin-left:0 !important; margin-right:0 !important; transform:none !important; }
+body.business-journal .article #section-03 > .chapter-heading { margin-bottom:20px !important; }
+body.business-journal .article #section-03 > .chapter-intro { padding:0 0 35px !important; margin-bottom:0 !important; border-bottom:1px solid var(--journal-rule) !important; }
+body.business-journal .article #section-03 > .chapter-intro p { max-width:none !important; }
+body.business-journal .article #section-03 > .case { position:relative; width:100% !important; max-width:none !important; margin:0 !important; padding:32px 0 58px !important; border-bottom:1px solid var(--journal-rule) !important; }
+body.business-journal .article #section-03 > .case + .case { margin-top:0 !important; }
+body.business-journal .article .case-index { display:block !important; margin:0 0 20px !important; color:var(--journal-gold) !important; font:italic 76px/.9 Georgia,serif !important; letter-spacing:-.04em !important; }
+body.business-journal .article .case-index .label-copy { font-size:0 !important; }
+body.business-journal .article .case-index .label-number { font:italic 76px/.9 Georgia,serif !important; }
+body.business-journal .article .case-grid { display:grid !important; width:100% !important; max-width:none !important; grid-template-columns:1.18fr .82fr !important; gap:27px !important; align-items:center !important; }
+body.business-journal .article .case-heading { width:100% !important; max-width:none !important; }
+body.business-journal .article .case-heading h3 { margin:0 0 22px !important; color:#171611 !important; font:400 clamp(36px,4vw,52px)/1.3 "Hiragino Mincho ProN","Yu Mincho",serif !important; letter-spacing:.04em !important; }
+body.business-journal .article .case-heading p { margin:0 0 1em !important; }
+body.business-journal .article .case-grid .case-photo { width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; border:0 !important; box-shadow:none !important; }
+body.business-journal .article .case-grid .case-photo::before { display:none !important; content:none !important; }
+body.business-journal .article .case-grid .case-photo img { display:block !important; width:100% !important; height:100% !important; object-fit:cover !important; transform:none !important; filter:none !important; }
+body.business-journal .article .case-grid .case-photo figcaption { color:#6f604a !important; font-size:12px !important; }
+body.business-journal .article .case-one .case-photo { grid-column:1 !important; grid-row:1 !important; aspect-ratio:1.35 !important; }
+body.business-journal .article .case-one .case-heading { grid-column:2 !important; grid-row:1 !important; padding-left:18px; border-left:1px solid var(--journal-rule); }
+body.business-journal .article .case-two .case-photo { grid-column:2 !important; grid-row:1 !important; aspect-ratio:1.3 !important; }
+body.business-journal .article .case-two .case-heading { grid-column:1 !important; grid-row:1 !important; padding-right:18px; }
+body.business-journal .article .case-three .case-grid { display:flex !important; flex-direction:column !important; align-items:stretch !important; }
+body.business-journal .article .case-three .case-photo { width:100% !important; aspect-ratio:2.15 !important; order:2 !important; }
+body.business-journal .article .case-three .case-heading { order:1 !important; }
+body.business-journal .article .case-three .case-heading p { max-width:620px; }
+body.business-journal .article .case > .reading-column { width:100% !important; max-width:none !important; margin:30px 0 0 !important; padding:0 !important; columns:2; column-gap:45px; }
+body.business-journal .article .case > .reading-column p { break-inside:avoid; margin:0 0 1.2em !important; }
+body.business-journal .article #section-04 > .chapter-heading,
+body.business-journal .article #section-05 > .chapter-heading { margin-left:0 !important; }
+body.business-journal .article #section-04 > .chapter-four-lead { width:100% !important; max-width:none !important; margin:0 0 36px !important; }
+body.business-journal .article :is(#section-04,#section-05) > .reading-column { width:100% !important; max-width:none !important; }
+body.business-journal .article #section-04 .kawai-photo--consultation,
+body.business-journal .article #section-05 .kawai-photo--future { display:block !important; width:100% !important; max-width:none !important; margin:40px 0 !important; padding:0 !important; border:0 !important; box-shadow:none !important; overflow:hidden !important; aspect-ratio:1.85 !important; }
+body.business-journal .article :is(#section-04,#section-05) .kawai-photo-backdrop { display:none !important; }
+body.business-journal .article :is(#section-04,#section-05) .kawai-photo img { width:100% !important; height:100% !important; object-fit:cover !important; transform:none !important; filter:none !important; }
+body.business-journal .article #section-04 .kawai-photo--consultation img { object-position:center 23% !important; }
+body.business-journal .article #section-05 .kawai-photo--future img { object-position:center 52% !important; }
+body.business-journal .next-section { display:block !important; width:min(980px,100%) !important; max-width:980px !important; min-height:0 !important; margin:0 auto !important; padding:60px 42px 90px !important; color:#242019 !important; background:var(--journal-paper) !important; text-align:left !important; }
+body.business-journal .next-inner { width:100% !important; max-width:none !important; margin:0 !important; padding:37px 0 0 !important; border-top:1px solid var(--journal-rule); }
+body.business-journal .next-kicker { color:#8c784f !important; font:700 13px/1.4 Georgia,serif !important; letter-spacing:.2em !important; }
+body.business-journal .next-section h2 { max-width:780px; margin:25px 0 32px !important; color:#171611 !important; font:400 clamp(46px,5vw,68px)/1.35 "Hiragino Mincho ProN","Yu Mincho",serif !important; letter-spacing:.035em !important; text-align:left !important; }
+body.business-journal .next-description { max-width:896px !important; margin:0 0 27px !important; color:#29241e !important; font:400 17px/1.88 "Hiragino Mincho ProN","Yu Mincho",serif !important; letter-spacing:.02em !important; text-align:left !important; }
+body.business-journal .next-button { display:none !important; }
+
+@media(max-width:900px) {
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article { width:100% !important; padding-inline:30px !important; }
+  body.business-journal .article .chapter { padding:50px 0 62px !important; }
+  body.business-journal .article .chapter-one { padding-top:90px !important; }
+  body.business-journal .article .chapter-one::after { font-size:110px; top:58px; }
+  body.business-journal .article .case > .reading-column { columns:1; }
+  body.business-journal .next-section { width:100% !important; padding:48px 30px 70px !important; }
+}
+@media(max-width:620px) {
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article { width:100% !important; padding-inline:20px !important; }
+  body.business-journal .article .chapter { padding:44px 0 56px !important; }
+  body.business-journal .article .chapter-one { padding-top:90px !important; }
+  body.business-journal .article .chapter-one::before { top:22px; font-size:10px; letter-spacing:.13em; }
+  body.business-journal .article .chapter-one::after { top:62px; right:0; font-size:68px; }
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article .chapter > .chapter-heading h2 { font-size:clamp(33px,8.7vw,45px) !important; line-height:1.3 !important; }
+  body.business-journal.magazine-intro .article .chapter > .chapter-heading h2::before { margin:0 0 24px !important; padding-bottom:13px !important; font-size:10px !important; letter-spacing:.13em !important; }
+  body.business-journal .article #section-01 > .chapter-heading,
+  body.business-journal .article #section-02 > .chapter-heading { width:100% !important; margin-bottom:24px !important; }
+  body.business-journal .article #section-01 > .chapter-heading h2::before,
+  body.business-journal .article #section-02 > .chapter-heading h2::before { margin-bottom:24px !important; }
+  body.business-journal .article .magazine-spread,
+  body.business-journal .article .magazine-montage,
+  body.business-journal .article .magazine-text-columns { display:flex !important; flex-direction:column !important; gap:22px !important; }
+  body.business-journal .article .magazine-spread--lead .magazine-copy,
+  body.business-journal .article .magazine-spread--founder .magazine-copy { order:1 !important; padding:0 !important; }
+  body.business-journal .article .magazine-spread--lead .magazine-photo,
+  body.business-journal .article .magazine-spread--founder .magazine-photo { order:2 !important; }
+  body.business-journal .article .magazine-spread--origin .magazine-copy,
+  body.business-journal .article .magazine-spread--advisers .magazine-copy { border-left:0; padding:0 !important; }
+  body.business-journal .article .magazine-spread--lead,
+  body.business-journal .article .magazine-spread--origin,
+  body.business-journal .article .magazine-spread--founder,
+  body.business-journal .article .magazine-spread--school,
+  body.business-journal .article .magazine-spread--advisers { margin-bottom:42px !important; }
+  body.business-journal .article .magazine-photo { width:100% !important; max-width:none !important; }
+  body.business-journal .article .magazine-photo--family,
+  body.business-journal .article .magazine-spread--founder .magazine-photo { aspect-ratio:1.45 !important; }
+  body.business-journal .article .magazine-montage .magazine-copy--context,
+  body.business-journal .article .magazine-montage .magazine-photo--planning,
+  body.business-journal .article .magazine-montage .magazine-photo--generation,
+  body.business-journal .article .magazine-montage .magazine-copy--legacy { order:initial !important; width:100% !important; margin:0 !important; }
+  body.business-journal .article #section-01 > .kawai-diagram[data-gold-variant] { aspect-ratio:360/238 !important; margin-top:40px !important; }
+  body.business-journal .article .case-grid,
+  body.business-journal .article .case-three .case-grid { display:flex !important; flex-direction:column !important; gap:22px !important; }
+  body.business-journal .article .case-one .case-heading,
+  body.business-journal .article .case-two .case-heading,
+  body.business-journal .article .case-three .case-heading { order:1 !important; padding:0 !important; border:0 !important; }
+  body.business-journal .article .case-one .case-photo,
+  body.business-journal .article .case-two .case-photo,
+  body.business-journal .article .case-three .case-photo { order:2 !important; width:100% !important; aspect-ratio:1.45 !important; }
+  body.business-journal .article .case-index .label-number { font-size:58px !important; }
+  body.business-journal .article .case-heading h3 { font-size:clamp(30px,7.5vw,39px) !important; }
+  body.business-journal .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p { font-size:16px !important; }
+  body.business-journal .next-section { padding:44px 20px 65px !important; }
+  body.business-journal .next-section h2 { font-size:clamp(30px,8vw,42px) !important; }
+  body.business-journal .next-description { font-size:16px !important; }
+}
+
+/* Final cascade: chapter IDs outrank the earlier variant rules. */
+body.business-journal { background:#fbf8f1 !important; }
+body.business-journal::before { display:none !important; background:none !important; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article { width:min(980px,100%) !important; max-width:980px !important; padding-inline:42px !important; }
+body.business-journal.magazine-intro .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) { padding-top:76px !important; padding-bottom:82px !important; }
+body.business-journal.magazine-intro .article #section-01 { padding-top:110px !important; }
+body.business-journal.magazine-intro .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) > .chapter-heading { width:100% !important; max-width:none !important; margin:0 0 34px !important; text-align:left !important; }
+body.business-journal.magazine-intro .article #section-01 > .chapter-heading { width:60% !important; margin-bottom:-78px !important; }
+body.business-journal.magazine-intro .article #section-02 > .chapter-heading { width:63% !important; margin-bottom:-42px !important; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) > .chapter-heading h2 { display:block !important; width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; background:none !important; border:0 !important; color:#171611 !important; font:400 clamp(48px,5.1vw,68px)/1.19 "Hiragino Mincho ProN","Yu Mincho",serif !important; letter-spacing:.035em !important; text-align:left !important; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) > .chapter-heading h2::before { display:block !important; position:static !important; width:100% !important; height:auto !important; margin:0 0 32px !important; padding:0 0 18px !important; border-bottom:1px solid var(--journal-rule) !important; background:none !important; color:#363028 !important; font:700 14px/1.3 Georgia,serif !important; letter-spacing:.23em !important; opacity:1 !important; }
+body.business-journal.magazine-intro .article #section-01 > .chapter-heading h2::before { content:"01  /  THE WHOLE PICTURE" !important; margin-bottom:55px !important; }
+body.business-journal.magazine-intro .article #section-02 > .chapter-heading h2::before { content:"02  /  FOR ENTREPRENEURS" !important; margin-bottom:54px !important; }
+body.business-journal.magazine-intro .article #section-03 > .chapter-heading h2::before { content:"03  /  THREE TURNING POINTS" !important; }
+body.business-journal.magazine-intro .article #section-04 > .chapter-heading h2::before { content:"04  /  THE DESIGN" !important; }
+body.business-journal.magazine-intro .article #section-05 > .chapter-heading h2::before { content:"05  /  LIFE BEYOND WEALTH" !important; }
+body.business-journal.magazine-intro .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) > .chapter-heading h2::after { display:none !important; content:none !important; }
+body.business-journal.magazine-intro .article #section-01 > .editorial-heading::before { display:none !important; content:none !important; }
+/* The supplied references use clear paper and typography over the photo edge. */
+body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .chapter-heading { z-index:20 !important; }
+body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .chapter-heading h2 span { position:relative !important; z-index:21 !important; text-shadow:0 1px 0 #fbf8f1,0 0 10px #fbf8f1,0 0 22px #fbf8f1 !important; }
+body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .magazine-spread { position:relative !important; z-index:1 !important; }
+body.business-journal.magazine-intro .article #section-01 > .kawai-diagram { display:none !important; }
+body.business-journal .article .journal-triad { width:100%; margin:52px 0 0; padding:32px 15px 28px; border-top:1px solid var(--journal-rule); border-bottom:1px solid var(--journal-rule); text-align:center; }
+body.business-journal .article .journal-triad div { display:flex; align-items:center; justify-content:space-evenly; gap:12px; color:#171611; font:400 clamp(48px,6vw,78px)/1.2 "Hiragino Mincho ProN","Yu Mincho",serif; letter-spacing:.05em; }
+body.business-journal .article .journal-triad i { color:var(--journal-gold); font:italic 38px/1 Georgia,serif; }
+body.business-journal .article .journal-triad p { margin:14px 0 0 !important; font-size:18px !important; letter-spacing:.11em !important; }
+/* Retire the former case-card chrome so the photographs and copy read as spreads. */
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > .case { position:relative !important; width:100% !important; max-width:none !important; margin:0 !important; padding:42px 0 64px !important; border:0 !important; border-bottom:1px solid var(--journal-rule) !important; background:none !important; box-shadow:none !important; }
+body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > .case + .case { margin-top:0 !important; }
+body.business-journal.magazine-intro .article #section-03 .case-index { position:static !important; display:block !important; width:auto !important; height:auto !important; margin:0 0 26px !important; padding:0 !important; background:none !important; color:var(--journal-gold) !important; box-shadow:none !important; text-align:left !important; }
+body.business-journal.magazine-intro .article #section-03 .case-index::before,
+body.business-journal.magazine-intro .article #section-03 .case-index::after { content:none !important; display:none !important; }
+body.business-journal.magazine-intro .article #section-03 .case-index .label-copy { font-size:0 !important; color:var(--journal-gold) !important; }
+body.business-journal.magazine-intro .article #section-03 .case-index .label-number { font:italic 82px/.9 Georgia,serif !important; color:var(--journal-gold) !important; }
+body.business-journal.magazine-intro .article #section-03 .case-grid { width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; border:0 !important; background:none !important; box-shadow:none !important; }
+body.business-journal.magazine-intro .article #section-03 .case-heading { width:100% !important; max-width:none !important; }
+body.business-journal.magazine-intro .article #section-03 .case-heading h3 { font:400 clamp(34px,3.7vw,48px)/1.3 "Hiragino Mincho ProN","Yu Mincho",serif !important; letter-spacing:.03em !important; }
+body.business-journal.magazine-intro .article #section-03 .case-photo { width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; border:0 !important; background:none !important; box-shadow:none !important; }
+body.business-journal.magazine-intro .article #section-03 .case-photo::before,
+body.business-journal.magazine-intro .article #section-03 .case-photo::after { content:none !important; display:none !important; }
+body.business-journal.magazine-intro .article #section-03 .case > .reading-column { width:100% !important; max-width:none !important; margin:30px 0 0 !important; padding:0 !important; columns:2; column-gap:45px; }
+body.business-journal.magazine-intro .article #section-03 .case > .reading-column p { break-inside:avoid; }
+body.business-journal.magazine-intro .article #section-03 > .case { display:grid !important; grid-template-columns:142px minmax(0,1fr) !important; align-items:center !important; column-gap:24px !important; }
+body.business-journal.magazine-intro .article #section-03 .case-index { grid-column:1 !important; grid-row:1 !important; margin:0 0 28px !important; border:0 !important; }
+body.business-journal.magazine-intro .article #section-03 .case-title { grid-column:2 !important; grid-row:1 !important; align-self:center !important; margin:0 0 28px !important; padding-left:22px !important; border-left:1px solid var(--journal-rule) !important; color:#171611 !important; font:400 clamp(38px,4.1vw,54px)/1.25 "Hiragino Mincho ProN","Yu Mincho",serif !important; letter-spacing:.03em !important; }
+body.business-journal.magazine-intro .article #section-03 .case-grid { grid-column:1/-1 !important; grid-row:2 !important; }
+body.business-journal.magazine-intro .article #section-03 .case > .reading-column { grid-column:1/-1 !important; grid-row:3 !important; }
+body.business-journal.magazine-intro .article #section-03 .case-one .case-heading { padding:0 0 0 22px !important; }
+body.business-journal.magazine-intro .article #section-03 .case-two .case-heading { padding:0 22px 0 0 !important; }
+body.business-journal.magazine-intro .article #section-03 .case-three .case-heading { padding:0 !important; }
+@media(min-width:621px) {
+  body.business-journal.magazine-intro .article #section-01 .magazine-photo--family,
+  body.business-journal.magazine-intro .article #section-02 .magazine-photo--founder { grid-column:6/13 !important; }
+  body.business-journal.magazine-intro .article #section-01 .magazine-spread--lead .magazine-copy,
+  body.business-journal.magazine-intro .article #section-02 .magazine-spread--founder .magazine-copy { grid-column:1/6 !important; }
+}
+@media(max-width:900px) { body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article { width:100% !important; padding-inline:30px !important; } }
+@media(max-width:620px) {
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a .article { width:100% !important; padding-inline:20px !important; }
+  body.business-journal.magazine-intro .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) { padding-top:44px !important; padding-bottom:56px !important; }
+  body.business-journal.magazine-intro .article #section-01 { padding-top:90px !important; }
+  body.business-journal.magazine-intro .article :is(#section-01,#section-02) > .chapter-heading { width:100% !important; margin-bottom:24px !important; }
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) > .chapter-heading h2 { font-size:clamp(33px,8.7vw,45px) !important; line-height:1.3 !important; }
+  body.business-journal.magazine-intro.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) > .chapter-heading h2::before { margin:0 0 24px !important; padding-bottom:13px !important; font-size:10px !important; letter-spacing:.13em !important; }
+  body.business-journal .article .journal-triad { margin-top:35px; padding:24px 0; }
+  body.business-journal .article .journal-triad div { font-size:clamp(25px,7vw,38px); gap:3px; }
+  body.business-journal .article .journal-triad i { font-size:20px; }
+  body.business-journal .article .journal-triad p { font-size:12px !important; }
+  body.business-journal.magazine-intro .article #section-03 .case > .reading-column { columns:1; }
+  body.business-journal.magazine-intro .article #section-03 > .case { grid-template-columns:76px minmax(0,1fr) !important; column-gap:12px !important; }
+  body.business-journal.magazine-intro .article #section-03 .case-title { margin-bottom:18px !important; padding-left:12px !important; font-size:clamp(27px,7vw,36px) !important; }
+  body.business-journal.magazine-intro .article #section-03 .case-index { margin-bottom:18px !important; }
+  body.business-journal.magazine-intro .article #section-03 .case-index .label-number { font-size:60px !important; }
+  body.business-journal.magazine-intro .article #section-03 .case-grid { display:flex !important; flex-direction:column !important; align-items:stretch !important; }
+  body.business-journal.magazine-intro .article #section-03 .case-grid .case-heading { width:100% !important; padding:0 !important; border:0 !important; order:1 !important; }
+  body.business-journal.magazine-intro .article #section-03 .case-grid .case-photo { width:100% !important; order:2 !important; aspect-ratio:1.45 !important; }
+}
