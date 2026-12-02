@@ -198,9 +198,11 @@ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-
  pointer-events:none;
  border:0 !important;
 }
+/* Ivory chapters use the plain paper color; no background watermark. */
 body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
- background:url("assets/k2-wordmark-watermark-20261203.svg") center/ min(78vw,640px) auto no-repeat !important;
- opacity:.11;
+ content:none !important;
+ display:none !important;
+ background:none !important;
 }
 body.reference-a #top .article :is(#section-02,#section-04)::after {
  background-position:center !important;
