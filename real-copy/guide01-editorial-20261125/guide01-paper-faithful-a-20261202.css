@@ -199,7 +199,7 @@ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-
  border:0 !important;
 }
 body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
- background:url("assets/k2-emblem-watermark.svg") center/ min(78vw,640px) auto no-repeat !important;
+ background:url("assets/k2-emblem-watermark.svg") center/ min(39vw,320px) auto no-repeat !important;
  opacity:.11;
 }
 body.reference-a #top .article :is(#section-02,#section-04)::after {
@@ -222,4 +222,21 @@ body.reference-a #top .article #section-04::after {
 }
 @media(prefers-reduced-motion:reduce) {
  body.reference-a #top .article :is(#section-02,#section-04)::after { animation:none; }
+}
+
+
+/* Approved central B heading: larger chapter number, centered emblem and fine rules. */
+body.reference-a #top .article :is(#section-01,#section-02) .paper-opener .paper-title { margin-inline:auto !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title { margin-inline:auto !important; }
+body.reference-a #top .article :is(#section-01,#section-02) .paper-opener { min-height:800px; }
+body.reference-a #top .article #section-02 .paper-opener { min-height:1080px; }
+body.reference-a #top .article :is(#section-01,#section-02) .paper-opener .paper-portrait { margin-top:188px !important; }
+body.reference-a #top .article #section-05 .paper-title::before { display:none !important; content:none !important; }
+@media(max-width:900px) and (min-width:701px) {
+ body.reference-a #top .article :is(#section-01,#section-02) .paper-opener { min-height:740px; }
+ body.reference-a #top .article #section-02 .paper-opener { min-height:1010px; }
+}
+@media(max-width:700px) {
+ body.reference-a #top .article :is(#section-01,#section-02) .paper-opener { min-height:0; }
+ body.reference-a #top .article :is(#section-01,#section-02) .paper-opener .paper-portrait { margin-top:0 !important; }
 }
