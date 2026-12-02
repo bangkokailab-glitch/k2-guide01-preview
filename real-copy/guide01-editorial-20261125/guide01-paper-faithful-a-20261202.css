@@ -105,12 +105,25 @@ body.reference-a #top .article #section-05 .paper-title::before {
  }
 }
 
-/* Frames sit outside the existing content box so photographs retain their dimensions. */
+/* The plaque rests on the frame's top edge; the photo grid keeps its original width. */
 body.reference-a #top .article #section-03 .paper-case {
  position:relative;
+ padding:0;
  margin-bottom:40px;
 }
-body.reference-a #top .article #section-03 .paper-case::before {
+body.reference-a #top .article #section-03 .paper-case + .paper-case { padding-top:0; }
+body.reference-a #top .article #section-03 .paper-case::before { content:none; }
+body.reference-a #top .article #section-03 .paper-case-title {
+ position:relative;
+ z-index:1;
+ margin:0;
+ transform:translateX(-16px);
+}
+body.reference-a #top .article #section-03 .paper-case-body {
+ position:relative;
+ padding:28px 0 54px;
+}
+body.reference-a #top .article #section-03 .paper-case-body::before {
  content:"";
  display:block;
  position:absolute;
@@ -122,14 +135,14 @@ body.reference-a #top .article #section-03 .paper-case:last-child { margin-botto
 
 /* One photographic ground, with the original brand emblem and transparent diagram. */
 body.reference-a #top .article #section-01 .paper-diagram-branded {
- width:100%;
- padding:24px 28px;
+ width:66%;
+ padding:15.84px 18.48px;
  box-sizing:border-box;
- background:linear-gradient(rgba(20,14,9,.45),rgba(20,14,9,.52)),url("assets/diagram-lp-dark-background.webp") center/cover no-repeat;
+ background:linear-gradient(rgba(20,14,9,.25),rgba(20,14,9,.32)),url("assets/diagram-lp-dark-background.webp") center/cover no-repeat;
 }
 body.reference-a #top .article #section-01 .paper-diagram-branded img {
  width:100%;
- max-width:640px;
+ max-width:422.4px;
  height:auto;
  margin:0 auto;
 }
@@ -163,6 +176,50 @@ body.reference-a #top .next-section::before {
 }
 @media(max-width:700px) {
  body.reference-a #top .article #section-03 .paper-case { margin-bottom:32px; }
- body.reference-a #top .article #section-03 .paper-case::before { inset:0 -10px; }
- body.reference-a #top .article #section-01 .paper-diagram-branded { padding:18px 0; }
+ body.reference-a #top .article #section-03 .paper-case-title { transform:translateX(-10px); }
+ body.reference-a #top .article #section-03 .paper-case-body { padding:24px 0 34px; }
+ body.reference-a #top .article #section-03 .paper-case-body::before { inset:0 -10px; }
+ body.reference-a #top .article #section-01 .paper-diagram-branded { padding:11.88px 0; }
+}
+
+/* Subtle fixed brand atmosphere, clipped to each chapter. */
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) {
+ clip-path:inset(0);
+}
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05)::after {
+ content:"" !important;
+ display:block !important;
+ position:fixed !important;
+ inset:0 !important;
+ width:100% !important;
+ height:100vh !important;
+ height:100lvh !important;
+ z-index:-1;
+ pointer-events:none;
+ border:0 !important;
+}
+body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
+ background:url("assets/header-logo.svg") center/ min(72vw,800px) auto no-repeat !important;
+ opacity:.065;
+}
+body.reference-a #top .article :is(#section-02,#section-04)::after {
+ background-position:center !important;
+ background-size:cover !important;
+ background-repeat:no-repeat !important;
+ opacity:.13;
+ animation:k2-office-drift 26s ease-in-out infinite alternate;
+}
+body.reference-a #top .article #section-02::after {
+ background-image:url("assets/g1-hero-option-b-private-office-20261127.jpg") !important;
+}
+body.reference-a #top .article #section-04::after {
+ background-image:url("assets/g1-hero-option-a-private-dialogue-20261127.jpg") !important;
+ animation-delay:-13s;
+}
+@keyframes k2-office-drift {
+ from { transform:scale(1.01) translateX(-.25%); }
+ to { transform:scale(1.055) translateX(.25%); }
+}
+@media(prefers-reduced-motion:reduce) {
+ body.reference-a #top .article :is(#section-02,#section-04)::after { animation:none; }
 }
