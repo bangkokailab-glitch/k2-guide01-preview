@@ -748,3 +748,48 @@ body.magazine-intro .article .magazine-spread--advisers .magazine-copy {
     margin-bottom: 47px;
   }
 }
+
+/* Keep the original Guide measure and one body type scale throughout. */
+body.magazine-intro .article :is(#section-01,#section-02,#section-03) p {
+  font-family: inherit !important;
+  font-size: 17px !important;
+  font-weight: 400 !important;
+  line-height: 1.9 !important;
+  letter-spacing: .012em !important;
+}
+@media (min-width: 901px) {
+  body.magazine-intro.heading-i.layout-study.layout-a .article {
+    padding-inline: max(76px, calc((100% - 896px) / 2)) !important;
+  }
+  body.magazine-intro.heading-i.layout-study.layout-a .article :is(#section-01,#section-02),
+  body.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > :is(.chapter-heading,.chapter-intro) {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    transform: none !important;
+  }
+}
+
+/* Retired image selectors had put the second and third photos over their copy. */
+body.magazine-intro.heading-i.layout-study.layout-a .article .magazine-spread--school .magazine-photo--school {
+  grid-column: 6 / 13 !important;
+  grid-row: 1 !important;
+  aspect-ratio: 1.5 !important;
+}
+body.magazine-intro.heading-i.layout-study.layout-a .article .magazine-spread--advisers .magazine-photo--advisers {
+  grid-column: 1 / 8 !important;
+  grid-row: 1 !important;
+  aspect-ratio: 1.5 !important;
+}
+
+body.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > .case {
+  margin-top: 62px !important;
+}
+body.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > .case + .case {
+  margin-top: 96px !important;
+}
+@media (max-width: 620px) {
+  body.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > .case { margin-top: 47px !important; }
+  body.magazine-intro.heading-i.layout-study.layout-a .article #section-03 > .case + .case { margin-top: 72px !important; }
+}
