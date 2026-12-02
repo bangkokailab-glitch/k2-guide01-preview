@@ -324,3 +324,32 @@ body.reference-a.heading-clear #top .article #section-01 .paper-portrait img { o
   padding-top:8px !important;
  }
 }
+
+/* Mobile: align every editorial photo and the approved diagram to the reading width. */
+@media (max-width:700px) {
+ body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-opener .paper-portrait {
+  width:100% !important;
+  margin-inline:0 !important;
+ }
+ body.reference-a.heading-clear #top .article #section-01 .paper-diagram-branded {
+  width:100%;
+  max-width:none;
+ }
+ body.reference-a.heading-clear #top .article #section-01 .paper-diagram-branded img {
+  max-width:none;
+ }
+ /* Fit the full library scene within the fixed mobile backdrop. */
+ body.reference-a.heading-clear #top .article #section-02::after {
+  background-color:#281c14 !important;
+  background-size:100% 100%,contain !important;
+  background-position:center,center !important;
+  /* The source is 1672 × 941: keep its full width and soften only the joins. */
+  mask-image:linear-gradient(to bottom,
+   transparent calc(50% - 28.14vw),
+   #000 calc(50% - 24vw),
+   #000 calc(50% + 24vw),
+   transparent calc(50% + 28.14vw));
+  animation:none;
+  transform:none !important;
+ }
+}

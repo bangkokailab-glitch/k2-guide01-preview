@@ -22,3 +22,14 @@
     padding: 12px;
   }
 }
+
+/* Match the original-layout case photos and diagram to the mobile reading width. */
+@media (max-width:620px) {
+ #top .article #family-office-diagram.k2-selected-diagram { padding-inline:0; }
+ #top .article #family-office-diagram.k2-selected-diagram img { max-width:none; }
+ body.heading-i.layout-study.layout-a .article .chapter-three .case .case-photo--filled {
+  width:calc(100% + 34px);
+  max-width:none;
+  margin-inline:-17px !important;
+ }
+}
