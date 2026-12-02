@@ -278,3 +278,9 @@ body.reference-a.heading-clear #top .article :is(#section-01,#section-02,#sectio
  width:100% !important;
  max-width:800px !important;
 }
+
+/* Match statement typography to chapter titles at every viewport width. */
+body.reference-a.heading-clear #top .article :is(#section-01,#section-02) .paper-statement {
+ width:100%;
+ max-width:800px;
+}
