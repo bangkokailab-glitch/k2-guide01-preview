@@ -1,0 +1,225 @@
+@charset "UTF-8";
+/* A: supplied editorial references; exact approved body copy retained. */
+
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) { --paper:#faf5ec; --ink:#211b15; --gold:#a88e55; display:block !important; position:relative !important; isolation:isolate; width:100% !important; max-width:none !important; margin:0 !important; padding:78px max(24px,calc((100% - 896px)/2)) 86px !important; background:var(--paper) !important; color:var(--ink) !important; border:0 !important; box-sizing:border-box; }
+body.reference-a #top .article :is(#section-02,#section-04) { --paper:#281c14; --ink:#f5ebdc; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05)::before { content:"" !important; display:block !important; position:absolute !important; left:50%; top:0; bottom:0; width:100vw; transform:translateX(-50%); z-index:-1; background:var(--paper) !important; border:0 !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05)::after { content:none !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-inner { width:100%; max-width:896px; margin:0 auto; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p { font-family:"Hiragino Mincho ProN","Yu Mincho",serif !important; font-size:19px !important; line-height:1.9 !important; font-weight:400 !important; letter-spacing:.035em !important; color:var(--ink) !important; margin:0 !important; padding:0 !important; max-width:none !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p + p { margin-top:1.15em !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title { position:relative !important; z-index:2; display:block !important; width:78% !important; max-width:700px !important; margin:0 0 34px !important; padding:0 !important; border:0 !important; background:none !important; line-height:0 !important; font-size:0 !important; text-align:left !important; transform:none !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title::before,body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title::after { display:none !important; content:none !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title img { width:100%; height:auto; display:block; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener { display:grid; grid-template-columns:minmax(0,.36fr) minmax(0,.64fr); grid-template-rows:auto 1fr; gap:24px 28px; min-height:670px; margin:0 0 54px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener .paper-title { grid-column:1/-1; grid-row:1; margin:0 !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-intro { grid-column:1; grid-row:2; align-self:center; padding-bottom:10px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-photo { position:relative; display:block !important; width:100% !important; max-width:none !important; padding:0 !important; margin:0 !important; border:0 !important; overflow:hidden; background:none !important; box-shadow:none !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-photo img { display:block; width:100% !important; height:100% !important; object-fit:cover !important; transform:none !important; filter:none !important; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener .paper-portrait { grid-column:2; grid-row:1/3; align-self:stretch; margin-top:58px !important; min-height:580px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-portrait img { object-position:53% center; }
+body.reference-a #top .article #section-02 .paper-opener { min-height:950px; }
+body.reference-a #top .article #section-02 .paper-portrait img { object-position:60% center; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-pair { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); gap:34px; align-items:center; margin:0 0 54px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-pair .paper-photo { aspect-ratio:1.3; align-self:stretch; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-copy { min-width:0; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-subtitle { font:400 38px/1.28 "Hiragino Mincho ProN","Yu Mincho",serif; color:var(--ink); margin:0 0 22px; letter-spacing:.03em; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-columns { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:30px 44px; margin:38px 0 0; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-columns > :last-child:nth-child(odd) { grid-column:1/-1; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-full { margin:0 0 52px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-statement { margin:55px 0 32px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-statement img { width:100%; height:auto; display:block; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-essence { margin-top:36px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-diagram { margin:48px auto 0; width:min(100%,640px); }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-diagram img { width:100%; height:auto; display:block; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case { padding:36px 0 54px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case + .paper-case { padding-top:40px; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-title { display:block; width:min(46%,400px); margin:0 0 28px; font-size:0; line-height:0; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-title img { display:block; width:100%; height:auto; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-pair { display:grid; grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr); gap:30px; align-items:center; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-pair .paper-photo { aspect-ratio:1.25; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-2 .paper-case-pair { grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-2 .paper-case-pair .paper-photo { grid-column:2; grid-row:1; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-2 .paper-case-pair .paper-copy { grid-column:1; grid-row:1; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-wide { aspect-ratio:2.15; }
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-consultation img { object-position:center top; }
+body.reference-a #top .article #section-05 .paper-title { margin-bottom:-60px !important; }
+body.reference-a #top .article #section-05 .paper-wide { aspect-ratio:1.8; }
+@media(max-width:900px) and (min-width:701px) {
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p { font-size:17px !important; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener { min-height:610px; }
+ body.reference-a #top .article #section-02 .paper-opener { min-height:880px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-subtitle { font-size:30px; }
+}
+@media(max-width:700px) {
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) { padding:48px 20px 58px !important; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) p { font-size:16px !important; line-height:1.9 !important; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-title { width:100% !important; margin-bottom:26px !important; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener { display:flex; flex-direction:column; min-height:0; gap:0; margin-bottom:36px; }
+ body.reference-a #top .article #section-02 .paper-opener { min-height:0; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener .paper-title { order:1; margin-bottom:-24px !important; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-opener .paper-portrait { order:2; min-height:0; margin:0 0 24px auto !important; width:91% !important; aspect-ratio:1; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-intro { order:3; padding:0; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-pair { display:flex; flex-direction:column; gap:24px; margin-bottom:36px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-pair .paper-photo { aspect-ratio:1.35; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-subtitle { font-size:31px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-columns { display:block; margin-top:27px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-columns > div + div { margin-top:1.3em; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-full { margin-bottom:34px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-statement { margin:38px 0 26px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-diagram { margin-top:34px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case { padding:30px 0 34px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case + .paper-case { padding-top:32px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-title { width:88%; max-width:340px; margin-bottom:24px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-pair { display:flex; flex-direction:column; gap:24px; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-case-pair .paper-photo { aspect-ratio:1.35; }
+ body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) .paper-wide { aspect-ratio:1.5; }
+ body.reference-a #top .article #section-05 .paper-title { margin-bottom:-24px !important; }
+}
+
+body.reference-a #top .paper-subtitle img { display:block; width:100%; max-width:330px; height:auto; }
+
+/* Chapter 05 retains a soft photo veil; chapter 01 uses only its SVG glyph halo. */
+body.reference-a #top .article #section-05 .paper-title::before {
+ content:"" !important;
+ display:block !important;
+ position:absolute;
+ z-index:-1;
+ pointer-events:none;
+ border:0;
+ transform:none;
+ width:auto;
+ height:auto;
+ inset:20% -3% -10% 24%;
+ background:radial-gradient(ellipse 60% 50% at 40% 50%,rgba(250,245,236,.98) 0%,rgba(250,245,236,.95) 36%,rgba(250,245,236,.8) 54%,rgba(250,245,236,.35) 72%,rgba(250,245,236,0) 91%);
+}
+body.reference-a #top .article #section-05 .paper-title::before {
+ inset:48% -3% -12% 0;
+ background:linear-gradient(to bottom,rgba(250,245,236,.98) 0%,rgba(250,245,236,.94) 42%,rgba(250,245,236,.72) 62%,rgba(250,245,236,.25) 80%,rgba(250,245,236,0) 100%);
+ mask-image:linear-gradient(to right,#000 0%,#000 76%,transparent 100%);
+}
+@media(max-width:700px) {
+ body.reference-a #top .article #section-05 .paper-title::before {
+  inset:50% 0 -14% 0;
+  background:radial-gradient(ellipse 57% 50% at 43% 50%,rgba(250,245,236,.98) 0%,rgba(250,245,236,.95) 42%,rgba(250,245,236,.72) 62%,rgba(250,245,236,.25) 80%,rgba(250,245,236,0) 100%);
+ }
+}
+
+/* The plaque rests on the frame's top edge; the photo grid keeps its original width. */
+body.reference-a #top .article #section-03 .paper-case {
+ position:relative;
+ padding:0;
+ margin-bottom:40px;
+}
+body.reference-a #top .article #section-03 .paper-case + .paper-case { padding-top:0; }
+body.reference-a #top .article #section-03 .paper-case::before { content:none; }
+body.reference-a #top .article #section-03 .paper-case-title {
+ position:relative;
+ z-index:1;
+ margin:0;
+ transform:translateX(-16px);
+}
+body.reference-a #top .article #section-03 .paper-case-body {
+ position:relative;
+ padding:28px 0 54px;
+}
+body.reference-a #top .article #section-03 .paper-case-body::before {
+ content:"";
+ display:block;
+ position:absolute;
+ inset:0 -16px;
+ border:1px solid rgba(168,142,85,.72);
+ pointer-events:none;
+}
+body.reference-a #top .article #section-03 .paper-case:last-child { margin-bottom:0; }
+
+/* One photographic ground, with the original brand emblem and transparent diagram. */
+body.reference-a #top .article #section-01 .paper-diagram-branded {
+ width:66%;
+ padding:15.84px 18.48px;
+ box-sizing:border-box;
+ background:linear-gradient(rgba(20,14,9,.25),rgba(20,14,9,.32)),url("assets/diagram-lp-dark-background.webp") center/cover no-repeat;
+}
+body.reference-a #top .article #section-01 .paper-diagram-branded img {
+ width:100%;
+ max-width:422.4px;
+ height:auto;
+ margin:0 auto;
+}
+
+/* Fixed image layers are clipped to their section, including mobile browsers. */
+body.reference-a #top :is(.hero,.next-section) {
+ position:relative;
+ isolation:isolate;
+ clip-path:inset(0);
+ background:none !important;
+}
+body.reference-a #top :is(.hero,.next-section)::before {
+ content:"" !important;
+ display:block !important;
+ position:fixed !important;
+ inset:0 !important;
+ width:100% !important;
+ height:100vh !important;
+ height:100lvh !important;
+ z-index:-1 !important;
+ pointer-events:none;
+ transform:none !important;
+ border:0 !important;
+ opacity:1 !important;
+}
+body.reference-a #top .hero::before {
+ background:linear-gradient(90deg,rgba(11,7,4,.55),rgba(11,7,4,.28)),url("assets/guide-office-background.webp") center/cover no-repeat !important;
+}
+body.reference-a #top .next-section::before {
+ background:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/next-office.webp") center/cover no-repeat !important;
+}
+@media(max-width:700px) {
+ body.reference-a #top .article #section-03 .paper-case { margin-bottom:32px; }
+ body.reference-a #top .article #section-03 .paper-case-title { transform:translateX(-10px); }
+ body.reference-a #top .article #section-03 .paper-case-body { padding:24px 0 34px; }
+ body.reference-a #top .article #section-03 .paper-case-body::before { inset:0 -10px; }
+ body.reference-a #top .article #section-01 .paper-diagram-branded { padding:11.88px 0; }
+}
+
+/* Subtle fixed brand atmosphere, clipped to each chapter. */
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05) {
+ clip-path:inset(0);
+}
+body.reference-a #top .article :is(#section-01,#section-02,#section-03,#section-04,#section-05)::after {
+ content:"" !important;
+ display:block !important;
+ position:fixed !important;
+ inset:0 !important;
+ width:100% !important;
+ height:100vh !important;
+ height:100lvh !important;
+ z-index:-1;
+ pointer-events:none;
+ border:0 !important;
+}
+body.reference-a #top .article :is(#section-01,#section-03,#section-05)::after {
+ background:url("assets/k2-emblem-watermark.svg") center/ min(78vw,640px) auto no-repeat !important;
+ opacity:.11;
+}
+body.reference-a #top .article :is(#section-02,#section-04)::after {
+ background-position:center !important;
+ background-size:cover !important;
+ background-repeat:no-repeat !important;
+ opacity:.05;
+ animation:k2-office-drift 26s ease-in-out infinite alternate;
+}
+body.reference-a #top .article #section-02::after {
+ background-image:url("assets/guide-office-background.webp") !important;
+}
+body.reference-a #top .article #section-04::after {
+ background-image:url("assets/guide-office-background.webp") !important;
+ animation-delay:-13s;
+}
+@keyframes k2-office-drift {
+ from { transform:scale(1.01) translateX(-.25%); }
+ to { transform:scale(1.055) translateX(.25%); }
+}
+@media(prefers-reduced-motion:reduce) {
+ body.reference-a #top .article :is(#section-02,#section-04)::after { animation:none; }
+}

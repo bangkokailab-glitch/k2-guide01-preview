@@ -1,0 +1,168 @@
+/* Kawai-approved Guide 1 image placements, 2026-12-02. */
+body.heading-i.layout-study.layout-a .article .kawai-photo {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 1672 / 941;
+  overflow: hidden;
+  border: 1px solid rgba(135, 108, 71, .26);
+  background: #ece5d9;
+}
+body.heading-i.layout-study.layout-a .article .photo.kawai-photo::before,
+body.heading-i.layout-study.layout-a .article .photo.kawai-photo::after {
+  content: none !important;
+  display: none !important;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo img {
+  display: block;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
+  filter: none;
+  transform: translateY(-50%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 3%, #000 97%, transparent);
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo-backdrop {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background-image: var(--kawai-photo-image);
+  background-position: center;
+  background-size: cover;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--family {
+  --kawai-photo-image: url("assets/family-lake-kawai.jpg");
+  width: 100%;
+  max-width: none;
+  margin: 36px 0 0;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--family img {
+  top: 0;
+  height: 100%;
+  transform: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
+  --kawai-photo-image: url("assets/entrepreneur-16x9-extension.jpg");
+  width: 100%;
+  margin: 0 auto 64px;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+  --kawai-photo-image: url("assets/consultation-16x9-extension.jpg");
+  width: 100%;
+  margin: 36px 0 46px;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur .kawai-photo-backdrop,
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation .kawai-photo-backdrop {
+  filter: blur(5px);
+  transform: scale(1.02);
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur img,
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation img {
+  top: 0;
+  left: 50%;
+  width: auto;
+  height: 100%;
+  max-width: none;
+  transform: translateX(-50%);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--future {
+  --kawai-photo-image: url("assets/future-life-4x3-extension.jpg");
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram {
+  display: grid;
+  place-items: center;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 896 / 402;
+  margin: 64px auto 0;
+  padding: 16px;
+  overflow: hidden;
+  background: #100b08 url("assets/diagram-lp-dark-background.webp") center 58% / cover no-repeat;
+  border: 0;
+  box-shadow: none;
+}
+body.heading-i.layout-study.layout-a .article .kawai-diagram img {
+  display: block;
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  max-width: calc(100% - 32px);
+  height: calc(100% - 32px);
+  object-fit: contain;
+  mix-blend-mode: normal;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .36);
+}
+body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation {
+  margin: 38px auto 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  text-align: left;
+}
+@media (max-width: 620px) {
+  body.heading-i.layout-study.layout-a .article .kawai-photo--family {
+    margin-top: 25px;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-photo--entrepreneur {
+    margin-bottom: 36px;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+    margin: 25px 0 30px;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-diagram {
+    display: block;
+    aspect-ratio: auto;
+    margin-top: 38px;
+    padding: 24px 8px;
+    background-image: url("assets/diagram-lp-dark-background-mobile.webp");
+    background-position: center 58%;
+  }
+  body.heading-i.layout-study.layout-a .article .kawai-diagram img {
+    position: static;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+  body.heading-i.layout-study.layout-a .article .chapter-one .chapter-continuation {
+    margin-top: 26px;
+  }
+}
+
+/* Crop only the bottom of the K2-supplied photo to match article photos. */
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation {
+  aspect-ratio: 1672 / 941;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation .kawai-photo-backdrop {
+  display: none;
+}
+body.heading-i.layout-study.layout-a .article .kawai-photo--consultation img {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
