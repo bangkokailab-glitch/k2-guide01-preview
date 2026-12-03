@@ -1,0 +1,98 @@
+@charset "UTF-8";
+
+/* Layout and photographs remain those of design 2. Only chapter and case
+   decoration is brought over from design 1; earlier editions are untouched. */
+body.combined-guide {
+  --combined-gutter:max(76px, calc((100% - 896px) / 2));
+  --combined-case-inset:31px;
+  --paper:#faf5ec;
+}
+body.heading-i.layout-study.layout-a.combined-guide #top .article {
+  width:100%; max-width:none; padding-inline:0; background:#faf5ec;
+}
+body.heading-i.layout-study.layout-a.combined-guide #top .article .chapter {
+  position:relative; isolation:isolate; width:100%; max-width:none;
+  padding-inline:var(--combined-gutter); background:#faf5ec;
+  clip-path:inset(0);
+}
+body.combined-guide #top .article :is(#section-02,#section-04) {
+  --ink:#f5ebdc; color:#f5ebdc; background:#281c14;
+}
+body.combined-guide #top .article :is(#section-02,#section-04) p { color:#f5ebdc; }
+body.combined-guide #top .article :is(#section-01,#section-03,#section-05)::after {
+  content:none; display:none;
+}
+body.combined-guide #top .article :is(#section-02,#section-04)::after {
+  content:""; display:block; position:fixed; inset:0; width:100%;
+  height:100vh; height:100lvh; z-index:-1; pointer-events:none; border:0;
+  background:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-background-study-20261203-b.jpg") center/cover no-repeat;
+  animation:combined-office-drift 26s ease-in-out infinite alternate;
+}
+body.combined-guide #top .article #section-04::after { animation-delay:-13s; }
+@keyframes combined-office-drift {
+  from { transform:scale(1.01) translateX(-.25%); }
+  to { transform:scale(1.055) translateX(.25%); }
+}
+
+/* The approved number/title artwork retains its exact type scale. */
+body.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b.combined-guide #top .article .chapter .combined-title {
+  position:relative; display:block; width:100% !important; max-width:800px !important;
+  margin:0 auto 36px !important; padding:0 !important; border:0 !important;
+  background:none !important; line-height:0 !important; font-size:0 !important;
+  transform:none !important;
+}
+body.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b.combined-guide #top .article .chapter .combined-title::before,
+body.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b.combined-guide #top .article .chapter .combined-title::after {
+  content:none !important; display:none !important;
+}
+body.combined-guide #top .article .combined-title img {
+  display:block; width:100%; height:auto; max-width:none; margin:0;
+}
+body.combined-guide #top .article .chapter-heading { margin-bottom:0; }
+
+/* Keep design 2's case grids and inner widths. Join the plaque and fine frame. */
+body.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article .chapter-three .case {
+  padding-top:0; padding-bottom:0; border-color:transparent; background:none;
+}
+body.combined-guide #top .article #section-03 .combined-case-title {
+  display:block; position:relative; width:min(calc(46% + var(--combined-case-inset) * .92),400px); margin:0 0 0 calc(-1 * var(--combined-case-inset));
+  padding:0; border:0; background:none; font-size:0; line-height:0;
+}
+body.combined-guide #top .article #section-03 .combined-case-title::before,
+body.combined-guide #top .article #section-03 .combined-case-title::after { content:none; display:none; }
+body.combined-guide #top .article #section-03 .combined-case-title img { display:block; width:100%; height:auto; }
+body.combined-guide #top .article #section-03 .combined-case-body { position:relative; padding:28px 0 54px; }
+body.combined-guide #top .article #section-03 .combined-case-body::before {
+  content:""; position:absolute; inset:0 calc(-1 * var(--combined-case-inset));
+  border:1px solid rgba(168,142,85,.72); pointer-events:none;
+}
+
+/* Retain the approved closing image and design 1's fixed-background treatment. */
+body.combined-guide #top .next-section {
+  position:relative; isolation:isolate; clip-path:inset(0); background:none !important;
+}
+body.combined-guide #top .next-section::before {
+  content:"" !important; display:block !important; position:fixed !important;
+  inset:0 !important; width:100% !important; height:100vh !important; height:100lvh !important;
+  z-index:-1 !important; pointer-events:none; border:0 !important;
+  opacity:1 !important; transform:none !important;
+  background:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/next-office.webp") center/cover no-repeat !important;
+}
+@media (max-width:900px) {
+  body.combined-guide { --combined-gutter:64px; --combined-case-inset:25px; }
+}
+@media (max-width:700px) {
+  body.combined-guide #top .article :is(#section-02,#section-04)::after {
+    background-image:linear-gradient(180deg,rgba(14,8,5,.55),rgba(14,8,5,.67)),url("assets/guide-background-library-mobile-20261203.jpg");
+    animation:none; transform:none;
+  }
+  body.heading-i.layout-study.layout-a.brand-study--a.brand-heading.brand-heading--b.combined-guide #top .article .chapter .combined-title { margin-bottom:26px !important; }
+  body.combined-guide #top .article #section-03 .combined-case-title { width:calc(88% + var(--combined-case-inset) * 1.76); max-width:340px; }
+  body.combined-guide #top .article #section-03 .combined-case-body { padding:24px 0 34px; }
+}
+@media (max-width:620px) {
+  body.combined-guide { --combined-gutter:20px; --combined-case-inset:17px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  body.combined-guide #top .article :is(#section-02,#section-04)::after { animation:none; }
+}
