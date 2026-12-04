@@ -40,7 +40,7 @@ body.refined-guide #top .article .guide-thought {
 }
 body.refined-guide #top .article #section-05 .guide-closing {
   max-width:840px;
-  margin:72px 0 36px;
+  margin:72px auto 36px;
   padding:0;
   border:0;
   background:none;
@@ -50,6 +50,7 @@ body.refined-guide #top .article #section-05 .guide-closing {
   font-weight:600;
   line-height:1.95;
   letter-spacing:.035em;
+  text-align:center;
   text-wrap:wrap;
   text-shadow:none;
   -webkit-text-stroke:0;
