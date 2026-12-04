@@ -34,15 +34,16 @@ body.series-guide.guide-two {
   --series-hero-position:center calc(50% + 90px);
   --series-hero:url('../guide02-editorial-20261127/assets/guide02-hero-v2.jpg');
   --series-hero-mobile:url('assets/g2-hero-mobile-20261205.jpg');
-  --series-next:url('../guide03-editorial-20261127/assets/guide03-hero-v2.jpg');
-  --series-next-mobile:url('assets/g3-hero-mobile-20261205.jpg');
+  --series-next:url('../guide03-editorial-20261127/assets/g3-decision-timing.jpg');
+  --series-next-mobile:var(--series-next);
+  --series-next-position:36% center;
 }
 body.series-guide.guide-three {
   --series-hero:url('../guide03-editorial-20261127/assets/guide03-hero-v2.jpg');
   --series-hero-mobile:url('assets/g3-hero-mobile-20261205.jpg');
-  --series-next:url('../guide01-editorial-20261125/assets/g1-hero-option-b-private-office-20261127.jpg');
+  --series-next:url('../guide01-editorial-20261125/assets/consultation-kawai.jpg');
   --series-next-mobile:var(--series-next);
-  --series-next-position:65% center;
+  --series-next-position:55% center;
 }
 body.series-guide.guide-faq {
   --series-hero:url('../guide01-editorial-20261125/assets/g1-hero-option-b-private-office-20261127.jpg');
@@ -64,8 +65,8 @@ body.series-guide.guide-three #section-02 {
   --section-position:52% center;
 }
 body.series-guide.guide-three #section-04 {
-  --section-photo:url('../guide01-editorial-20261125/assets/editorial-planning-desk-20261202.jpg');
-  --section-position:45% center;
+  --section-photo:url('../guide02-editorial-20261127/assets/g2-photo-03-world-life.jpg');
+  --section-position:50% 62%;
 }
 body.series-guide.guide-faq #section-02 {
   --section-photo:url('../guide01-editorial-20261125/assets/guide-background-study-20261203-c.jpg');
@@ -151,13 +152,7 @@ body.series-guide #top .article .series-option-body {
   border:1px solid rgba(168,142,85,.72); padding:32px 30px 38px;
 }
 body.series-guide #top .article .series-option-body .reading-column { margin-top:24px; }
-/* Existing explanatory diagrams remain legible in the larger-text edition. */
-body.series-guide.guide-three #top .article .visual-plan.guide-visual { width:100%; max-width:none; }
-body.series-guide.guide-three #top .article .visual-plan.guide-visual p {
-  font-size:17px; line-height:1.8; -webkit-text-stroke:0; text-wrap:balance;
-}
-body.series-guide #top .article .visual-plan.guide-visual p::before { content:none; }
-/* FAQ is grouped by subject while retaining all original questions and answers. */
+/* Short groups of reader questions complement the LP service FAQ. */
 body.series-guide.guide-faq #top .article .faq-item {
   display:grid; grid-template-columns:78px minmax(0,1fr); gap:24px;
   margin:0; padding:38px 0; border-bottom:1px solid rgba(168,142,85,.35);
@@ -171,6 +166,10 @@ body.series-guide.guide-faq #top .article .faq-number__letter { font-size:.55em;
 body.series-guide.guide-faq #top .article .faq-content h3 {
   margin:0 0 24px; padding:0; border:0; background:none;
   font-size:27px; font-weight:500; line-height:1.65; letter-spacing:.025em; color:inherit;
+}
+body.series-guide.guide-faq #top .article .faq-content h3::before,
+body.series-guide.guide-faq #top .article .faq-content h3::after {
+  content:none !important; display:none !important;
 }
 body.series-guide.guide-faq #top .article .faq-answer { display:flex; gap:18px; align-items:flex-start; }
 body.series-guide.guide-faq #top .article .faq-answer-mark { color:#a58b52; font:italic 24px/1.6 Georgia,serif; flex:0 0 auto; }
@@ -211,7 +210,6 @@ body.series-guide.guide-faq #top .article .faq-number::before { content:none !im
   body.series-guide #top .article .series-option-body :is(.photo,.photo-board) {
     width:calc(100% + 34px); max-width:none; margin-inline:-17px;
   }
-  body.series-guide.guide-three #top .article .guide-questions__steps small { font-size:14px; line-height:1.6; }
   body.series-guide.guide-faq #top .article .faq-item { grid-template-columns:1fr; gap:12px; padding:26px 0 32px; }
   body.series-guide.guide-faq #top .article p.faq-number { font-size:30px; }
   body.series-guide.guide-faq #top .article .faq-content h3 { font-size:23px; }
