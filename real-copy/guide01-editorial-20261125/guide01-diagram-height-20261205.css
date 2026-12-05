@@ -1,0 +1,23 @@
+/* Only the refined Guide 1 loads this adjustment. Keep the approved width and artwork. */
+@media (min-width: 621px) {
+  /* Read the same content width used by the chapter's 1672:941 photographs. */
+  body.refined-guide #top .article #section-01 {
+    container-type: inline-size;
+  }
+
+  body.refined-guide #top .article #family-office-diagram.k2-selected-diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100cqw * 941 / 1672);
+  }
+
+  body.refined-guide #top .article #family-office-diagram.k2-selected-diagram img {
+    height: 100%;
+    max-height: 100%;
+    min-height: 0;
+    object-fit: contain;
+    object-position: center;
+  }
+}
+/* At 620px and below, retain the existing readable artwork size and natural height. */
