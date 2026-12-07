@@ -1,0 +1,45 @@
+@charset "UTF-8";
+
+/* The chapter numerals and FO symbol are reused without changing their shapes. */
+body.series-guide.guide-two #top .article #section-03 .series-option-title {
+  position:relative;
+}
+body.series-guide.guide-two #top .article .series-option-index {
+  display:flex;
+  align-items:baseline;
+  gap:.35em;
+  padding-right:42px;
+}
+body.series-guide.guide-two #top .article .series-option-index .case-number {
+  display:inline-block;
+  flex:0 0 auto;
+  position:static;
+  width:21.5px;
+  height:16.34px;
+  max-width:none;
+  margin:0;
+  transform:translateY(1px);
+}
+body.series-guide.guide-two #top .article .series-option-title > .case-fo-symbol {
+  position:absolute;
+  top:12px;
+  right:18px;
+  display:block;
+  width:32px;
+  height:auto;
+  max-width:none;
+  margin:0;
+  pointer-events:none;
+}
+
+/* Overseas setting: native landscape and portrait images, with the existing text shade. */
+body.series-guide.guide-two #section-02 {
+  --section-photo:url('assets/g2-overseas-background-20261208.jpg');
+  --section-position:center center;
+}
+@media (max-width:700px) {
+  body.series-guide.guide-two #section-02 {
+    --section-photo:url('assets/g2-overseas-background-mobile-20261208.jpg');
+    --section-position:center center;
+  }
+}
