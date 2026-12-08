@@ -264,9 +264,22 @@ body.series-guide.guide-two #top .article .series-option-body .photo {
 }
 
 /* Guide1's 1px frame, composited over its paper backing (#ece5d9).
-   Draw inside the existing box so every photo/diagram keeps its dimensions. */
+   Paint above the full-bleed image: an inset outline on the figure is hidden
+   by its positioned img. This overlay preserves the existing media dimensions. */
 body.series-guide:is(.guide-two,.guide-three) #top .article
 :is(#section-02,#section-04).scene-chapter :is(.photo,.k2-readable-diagram) {
-  outline:1px solid #d2c6b3;
-  outline-offset:-1px;
+  position:relative;
+  outline:none;
+}
+body.series-guide:is(.guide-two,.guide-three) #top .article
+:is(#section-02,#section-04).scene-chapter :is(.photo,.k2-readable-diagram)::after {
+  all:unset;
+  content:"" !important;
+  display:block;
+  position:absolute;
+  inset:0;
+  z-index:3;
+  box-sizing:border-box;
+  border:1px solid #d2c6b3;
+  pointer-events:none;
 }
