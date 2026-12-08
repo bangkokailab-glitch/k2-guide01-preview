@@ -1,0 +1,39 @@
+/* Match Guide 2's approved diagram size without cropping or distorting the artwork. */
+body.series-guide.guide-three #top .article .question-diagram {
+  display: block;
+  width: 100%;
+  margin: 36px auto;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+body.series-guide.guide-three #top .article .question-diagram img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+@media (min-width: 621px) {
+  body.series-guide.guide-three #top .article #section-04 {
+    container-type: inline-size;
+  }
+
+  /* Same height as the Guide 1 and Guide 2 diagram containers. */
+  body.series-guide.guide-three #top .article .question-diagram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(100cqw * 941 / 1672);
+  }
+
+  body.series-guide.guide-three #top .article .question-diagram img {
+    width: auto;
+    height: 100%;
+    max-height: 100%;
+    min-height: 0;
+  }
+}
