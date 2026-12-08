@@ -136,6 +136,20 @@ body.series-guide #top .article .series-closing {
   text-align:center; -webkit-text-stroke:0; text-wrap:pretty;
 }
 body.series-guide #top .article .series-closing-block { border:0; padding:0; margin:0; }
+/* Guide3's nested paragraph inherits the closing size, not the body-copy size. */
+body.series-guide.guide-three #top .article .series-closing--four-lines { max-width:none; }
+body.series-guide.guide-three #top .article .series-closing--four-lines > p {
+  margin:0;
+  font-size:inherit;
+  line-height:inherit;
+  letter-spacing:inherit;
+}
+body.series-guide.guide-three #top .article .series-closing--four-lines .series-closing-row {
+  display:block;
+}
+body.series-guide.guide-three #top .article .series-closing--four-lines .series-closing-row:nth-child(3) {
+  margin-top:1em;
+}
 /* Guide2 option panels use the same restrained label/frame pairing as Guide1. */
 body.series-guide.guide-two #top .article #section-03 .case {
   border:0; padding:0; margin:48px 0;
@@ -255,7 +269,8 @@ body.series-guide.guide-two #top .article .series-option-body .photo {
   body.series-guide #top .article .series-closing-row {
     display:block;
   }
-  body.series-guide.guide-two #top .article .series-closing--two-lines {
+  body.series-guide.guide-two #top .article .series-closing--two-lines,
+  body.series-guide.guide-three #top .article .series-closing--four-lines {
     max-width:none;
     font-size:24px;
     letter-spacing:0;
