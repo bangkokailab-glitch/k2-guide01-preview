@@ -1,0 +1,54 @@
+/* Shared readable diagram format for Guides 1, 2 and 3. */
+body.refined-guide #top .article .k2-readable-diagram:is(#family-office-diagram, #independent-choices-diagram, #question-framing-diagram) {
+  display: block;
+  box-sizing: border-box;
+  width: min(100%, 660px);
+  height: auto;
+  margin: 64px auto 0;
+  padding: 17.68px 20.625px;
+  border: 0;
+  background:
+    linear-gradient(rgba(20,14,9,.25), rgba(20,14,9,.32)),
+    url("../guide01-editorial-20261125/assets/diagram-lp-dark-background.webp") center / cover no-repeat;
+}
+
+body.refined-guide #top .article .k2-readable-diagram:is(#family-office-diagram, #independent-choices-diagram, #question-framing-diagram) img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (min-width: 621px) {
+  body.refined-guide #top .article .chapter:has(> .k2-readable-diagram) {
+    container-type: inline-size;
+  }
+
+  body.refined-guide #top .article .k2-readable-diagram:is(#family-office-diagram, #independent-choices-diagram, #question-framing-diagram) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: min(562.8px, calc(100cqw * 562.8 / 660));
+  }
+
+  body.refined-guide #top .article .k2-readable-diagram:is(#family-office-diagram, #independent-choices-diagram, #question-framing-diagram) img {
+    height: 100%;
+    max-height: 100%;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 620px) {
+  body.refined-guide #top .article .k2-readable-diagram:is(#family-office-diagram, #independent-choices-diagram, #question-framing-diagram) {
+    width: calc(100% + 16px);
+    margin: 38px -8px 0;
+    padding: 12px 0;
+  }
+
+  body.refined-guide #top .article .k2-readable-diagram:is(#family-office-diagram, #independent-choices-diagram, #question-framing-diagram) img {
+    max-width: none;
+  }
+}

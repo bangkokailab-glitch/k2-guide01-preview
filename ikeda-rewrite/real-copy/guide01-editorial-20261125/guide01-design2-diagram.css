@@ -1,0 +1,35 @@
+/* Design 2: reuse the approved single-ring A2 diagram from Design 1. */
+#top .article #family-office-diagram.k2-selected-diagram {
+  display: block;
+  box-sizing: border-box;
+  width: min(100%, 591.36px);
+  margin: 64px auto 0;
+  padding: 15.84px 18.48px;
+  border: 0;
+  background: linear-gradient(rgba(20,14,9,.25), rgba(20,14,9,.32)),
+    url("assets/diagram-lp-dark-background.webp") center / cover no-repeat;
+}
+#top .article #family-office-diagram.k2-selected-diagram img {
+  display: block;
+  width: 100%;
+  max-width: 422.4px;
+  height: auto;
+  margin: 0 auto;
+}
+@media (max-width: 620px) {
+  #top .article #family-office-diagram.k2-selected-diagram {
+    margin-top: 38px;
+    padding: 12px;
+  }
+}
+
+/* Match the original-layout case photos and diagram to the mobile reading width. */
+@media (max-width:620px) {
+ #top .article #family-office-diagram.k2-selected-diagram { padding-inline:0; }
+ #top .article #family-office-diagram.k2-selected-diagram img { max-width:none; }
+ body.heading-i.layout-study.layout-a .article .chapter-three .case .case-photo--filled {
+  width:calc(100% + 34px);
+  max-width:none;
+  margin-inline:-17px !important;
+ }
+}
