@@ -249,3 +249,16 @@ body.series-guide.guide-two #top .article .series-option-body .photo {
     margin-inline:-17px;
   }
 }
+
+/* Requested sentence breaks on desktop; narrow screens keep natural wrapping. */
+@media (min-width: 1024px) {
+  body.series-guide #top .article .series-closing-row {
+    display:block;
+  }
+  body.series-guide.guide-two #top .article .series-closing--two-lines {
+    max-width:none;
+    font-size:24px;
+    letter-spacing:0;
+    text-wrap:wrap;
+  }
+}
