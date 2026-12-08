@@ -262,3 +262,11 @@ body.series-guide.guide-two #top .article .series-option-body .photo {
     text-wrap:wrap;
   }
 }
+
+/* Guide1's 1px frame, composited over its paper backing (#ece5d9).
+   Draw inside the existing box so every photo/diagram keeps its dimensions. */
+body.series-guide:is(.guide-two,.guide-three) #top .article
+:is(#section-02,#section-04).scene-chapter :is(.photo,.k2-readable-diagram) {
+  outline:1px solid #d2c6b3;
+  outline-offset:-1px;
+}
