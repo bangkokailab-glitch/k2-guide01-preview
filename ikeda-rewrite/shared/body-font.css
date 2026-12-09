@@ -43,3 +43,8 @@ body.refined-guide .k2-footer-visual .k2-footer-description {
 body.refined-guide:not(.guide-faq) #top .article strong.guide-thought {
   font-size: calc(1em + 1px);
 }
+
+/* The closing statement is a separate typographic element, not inline emphasis. */
+body.refined-guide.guide-three #top .article .series-closing strong.guide-thought {
+  font-size: inherit;
+}
