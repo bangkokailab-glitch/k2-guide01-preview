@@ -1,16 +1,16 @@
 @charset "UTF-8";
 
 /* Ikeda rewrite only. This file changes font families, never text metrics.
-   The existing serif design continues to own headings, buttons, hero copy,
-   photo-overlay chapters (02/04), and every part of the footer visual. */
+   Headings, chapter labels, hero copy and buttons keep their original fonts.
+   Reading text uses the same family on paper and photographic backgrounds. */
 :root {
   --ikeda-body-font: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, "Segoe UI", sans-serif;
 }
 
-/* The paper chapters contain ordinary reading text. Target text elements,
+/* All chapters contain reading text, including photo overlays. Target text elements,
    not the chapter/prose containers, so nested headings keep their own font.
    FAQ numbers belong to their questions, not to the answer body. */
-body.refined-guide #top .article > .chapter:not(#section-02):not(#section-04) :is(
+body.refined-guide #top .article > .chapter :is(
   p:not(.faq-number):not(.chapter-kicker):not(.statement-mark),
   li, dt, dd, td, th, caption, figcaption
 ) {
@@ -19,7 +19,7 @@ body.refined-guide #top .article > .chapter:not(#section-02):not(#section-04) :i
 
 /* Inline links follow the role of the surrounding prose. Heading links and
    button links are deliberately outside these selectors. */
-body.refined-guide #top .article > .chapter:not(#section-02):not(#section-04) :is(
+body.refined-guide #top .article > .chapter :is(
   p:not(.faq-number):not(.chapter-kicker):not(.statement-mark),
   li, dt, dd, td, th, caption, figcaption
 ) a:not([role="button"]):not(.k2-footer-button):not(.next-button) {
@@ -30,5 +30,11 @@ body.refined-guide #top .article > .chapter:not(#section-02):not(#section-04) :i
    logo images and all button styles are untouched. */
 body.refined-guide #guide-nav :is(a, span),
 body.refined-guide .guide-footer nav :is(a, small) {
+  font-family: var(--ikeda-body-font);
+}
+
+/* Include both the visible footer copy and its hidden sizing copies so the
+   common description slot and button baseline use the same font metrics. */
+body.refined-guide .k2-footer-visual .k2-footer-description {
   font-family: var(--ikeda-body-font);
 }
