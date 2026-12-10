@@ -177,6 +177,13 @@ body.series-guide.guide-faq #top .article p.faq-number {
   -webkit-text-stroke:0;
 }
 body.series-guide.guide-faq #top .article .faq-number__letter { font-size:.55em; margin-right:3px; }
+/* Question numbers use equal-width lining figures, with no descenders. */
+body.series-guide.guide-faq #top .article .faq-number__digits {
+  display:inline-block; width:2ch;
+  font-family:Arial,Helvetica,sans-serif; font-style:normal;
+  font-variant-numeric:lining-nums tabular-nums; font-kerning:none;
+  letter-spacing:0;
+}
 body.series-guide.guide-faq #top .article .faq-content h3 {
   margin:0 0 24px; padding:0; border:0; background:none;
   font-size:27px; font-weight:500; line-height:1.65; letter-spacing:.025em; color:inherit;
