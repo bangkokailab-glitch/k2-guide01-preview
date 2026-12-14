@@ -140,8 +140,8 @@ body.series-guide #top .article .series-closing {
 }
 body.series-guide #top .article .series-closing-block { border:0; padding:0; margin:0; }
 /* Guide3's nested paragraph inherits the closing size, not the body-copy size. */
-body.series-guide.guide-three #top .article :is(.series-closing--four-lines,.series-closing--five-lines) { max-width:none; }
-body.series-guide.guide-three #top .article :is(.series-closing--four-lines,.series-closing--five-lines) > p {
+body.series-guide.guide-three #top .article :is(.series-closing--two-lines,.series-closing--four-lines,.series-closing--five-lines) { max-width:none; }
+body.series-guide.guide-three #top .article :is(.series-closing--two-lines,.series-closing--four-lines,.series-closing--five-lines) > p {
   margin:0;
   font-size:inherit;
   line-height:inherit;
@@ -282,7 +282,7 @@ body.series-guide.guide-two #top .article .series-option-body .photo {
     display:block;
   }
   body.series-guide.guide-two #top .article .series-closing--two-lines,
-  body.series-guide.guide-three #top .article :is(.series-closing--four-lines,.series-closing--five-lines) {
+  body.series-guide.guide-three #top .article :is(.series-closing--two-lines,.series-closing--four-lines,.series-closing--five-lines) {
     max-width:none;
     font-size:24px;
     letter-spacing:0;
