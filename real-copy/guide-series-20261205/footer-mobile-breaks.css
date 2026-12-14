@@ -1,0 +1,9 @@
+/* Smartphone-only phrase breaks; desktop keeps the original text flow and breaks. */
+@media (max-width:620px) {
+  .k2-footer-visual .footer-mobile-balanced {
+    height:auto;
+    min-height:max(var(--k2-description-height), 18em);
+  }
+  .footer-mobile-balanced .footer-desktop-break { display:none; }
+  .footer-mobile-balanced .footer-mobile-line { display:block; text-wrap:balance; }
+}
