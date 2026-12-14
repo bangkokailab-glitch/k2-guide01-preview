@@ -1,9 +1,11 @@
-/* Smartphone-only phrase breaks; desktop keeps the original text flow and breaks. */
+/* Mobile uses the full shared Guide 1/2 reading width and natural wrapping.
+   Desktop retains its original paragraph breaks. */
 @media (max-width:620px) {
   .k2-footer-visual .footer-mobile-balanced {
     height:auto;
-    min-height:max(var(--k2-description-height), 18em);
+    min-height:var(--k2-description-height);
+    text-wrap:wrap;
   }
   .footer-mobile-balanced .footer-desktop-break { display:none; }
-  .footer-mobile-balanced .footer-mobile-line { display:block; text-wrap:balance; }
+  .footer-mobile-balanced .footer-mobile-line { display:inline; }
 }
