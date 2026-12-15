@@ -1,0 +1,48 @@
+/* The supplied QA manuscript has multi-paragraph answers and unnumbered themes. */
+body.series-guide.guide-faq #top .article .faq-introduction {
+  padding-block: 72px 48px;
+}
+body.series-guide.guide-faq #top .article .faq-theme-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+body.series-guide.guide-faq #top .article .faq-theme-heading .chapter-kicker {
+  margin: 0 0 18px;
+  color: #9d824e;
+  font: 400 13px/1.6 Georgia, serif;
+  letter-spacing: .18em;
+}
+body.series-guide.guide-faq #top .article .faq-theme-title {
+  position: static;
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0 0 28px;
+  border: 0;
+  border-bottom: 1px solid #b7a67f;
+  background: none;
+  font: 400 clamp(26px, 3vw, 36px)/1.7 "Hiragino Mincho ProN", "Yu Mincho", serif;
+  color: inherit;
+  letter-spacing: .02em;
+  text-wrap: balance;
+}
+body.series-guide.guide-faq #top .article .faq-theme-title::before,
+body.series-guide.guide-faq #top .article .faq-theme-title::after { content: none; }
+body.series-guide.guide-faq #top .article .scene-chapter .chapter-kicker { color: #d0b67d; }
+body.series-guide.guide-faq #top .article .faq-answer-copy { flex: 1 1 auto; min-width: 0; }
+body.series-guide.guide-faq #top .article .faq-answer-copy p + p { margin-top: 1.35em; }
+body.series-guide.guide-faq #top .article .faq-answer-copy p { text-wrap: pretty; }
+body.series-guide.guide-faq #top .hero h1 { text-wrap: balance; }
+@media (max-width: 620px) {
+  body.series-guide.guide-faq #top .article .faq-introduction { padding-block: 48px 28px; }
+  body.series-guide.guide-faq #top .article .faq-theme-heading .chapter-kicker { font-size: 11px; }
+  body.series-guide.guide-faq #top .article .faq-theme-title { font-size: 26px; padding-bottom: 22px; }
+  body.series-guide.guide-faq.heading-i.layout-a #top .hero h1 {
+    font-size: clamp(19px, 5.8vw, 27px);
+    white-space: nowrap;
+  }
+}
+
+body.series-guide.guide-faq #top .article .faq-theme-heading .chapter-kicker { text-align:center; }
+body.series-guide.guide-faq #top .article .scene-chapter .faq-theme-title { color:#fffdf7 !important; }

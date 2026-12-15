@@ -1,0 +1,103 @@
+/* CASE and OPTION share the same label, title alignment and quiet frame. */
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-banner {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  position: relative;
+  width: 400px;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 15px 24px 18px;
+  border: 0;
+  border-left: 2px solid #ab8e52;
+  background: #281c14;
+  color: #fff8ec;
+  font-size: 27px;
+  line-height: 1.5;
+  letter-spacing: .03em;
+}
+body.refined-guide.combined-guide #top .article #section-03 .combined-case-title.k2-case-banner {
+  margin-left: calc(-1 * var(--combined-case-inset));
+  max-width: calc(100% + 2 * var(--combined-case-inset));
+}
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-banner::before,
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-banner::after { content: none; display: none; }
+body.refined-guide.combined-guide #top .article .k2-case-index {
+  display: block;
+  align-self: flex-start;
+  margin: 0 0 4px;
+  color: #c7af78;
+  font: 400 17px/1.5 Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: .1em;
+}
+body.refined-guide.combined-guide #top .article .k2-case-heading {
+  display: block;
+  width: 100%;
+  text-align: right;
+  font: 400 27px/1.6 "Hiragino Mincho ProN", "Yu Mincho", serif;
+  text-wrap: balance;
+}
+/* All CASE paragraphs participate in one flow, including the second paragraph. */
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow {
+  display: flow-root;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow .k2-case-flow-photo {
+  display: block;
+  position: relative;
+  float: left;
+  width: 43%;
+  max-width: 480px;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: auto;
+  margin: 0 32px 20px 0;
+  padding: 0;
+  border: 0;
+  overflow: visible;
+}
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow-photo img {
+  position: static;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transform: none;
+}
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow-photo::before,
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow-photo::after { content: none; }
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow-photo figcaption {
+  position: static;
+  display: block;
+  margin-top: 8px;
+  padding: 0;
+  color: #665746;
+  background: none;
+  font-size: 12px;
+  line-height: 1.6;
+}
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow > p {
+  clear: none;
+  margin: 0 0 28px;
+}
+body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow > p:last-child { margin-bottom: 0; }
+@media (max-width: 900px) {
+  body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow .k2-case-flow-photo {
+    float: none;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 26px;
+  }
+  body.refined-guide.combined-guide #top .article #section-03 .k2-case-flow-photo img { aspect-ratio: 1.5; }
+}
+@media (max-width: 620px) {
+  body.refined-guide.combined-guide #top .article #section-03 .k2-case-banner { width: 100%; padding: 14px 20px 17px; }
+  body.refined-guide.combined-guide #top .article #section-03 .combined-case-title.k2-case-banner { width: calc(100% + 2 * var(--combined-case-inset)); }
+  body.refined-guide.combined-guide #top .article .k2-case-heading { font-size: 25px; }
+  body.refined-guide.combined-guide #top .article .k2-case-index { font-size: 15px; }
+}
