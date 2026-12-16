@@ -8,3 +8,18 @@ body.series-guide.guide-faq #top .article .faq-answer-copy p { text-wrap:wrap; }
  body.series-guide.guide-faq #top .article .faq-introduction { padding-block:48px 28px; }
  body.series-guide.guide-faq.heading-i.layout-a #top .hero h1 { font-size:clamp(19px,5.2vw,27px); white-space:normal; }
 }
+
+/* Same outlined Didot Italic shapes as Guide chapter numbers. */
+body.series-guide.guide-faq #top .article p.faq-number { display:flex; align-items:flex-start; gap:5px; }
+body.series-guide.guide-faq #top .article .faq-number__letter { display:block; font-size:inherit; margin:0; }
+body.series-guide.guide-faq #top .article .faq-number__digits { display:block; width:auto; }
+body.series-guide.guide-faq #top .article .faq-number img { display:block; height:44px; width:auto; max-width:none; }
+body.series-guide.guide-faq #top .article .faq-number__letter img { height:36px; margin-top:6px; }
+body.series-guide.guide-faq #top .article .faq-answer-mark img { display:block; height:34px; width:auto; max-width:none; }
+.faq-label-accessible { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+body.series-guide.guide-faq #top .article .scene-chapter :is(.faq-number,.faq-answer-mark) img { filter:brightness(1.25); }
+@media(max-width:620px) {
+ body.series-guide.guide-faq #top .article .faq-number img { height:38px; }
+ body.series-guide.guide-faq #top .article .faq-number__letter img { height:32px; margin-top:4px; }
+ body.series-guide.guide-faq #top .article .faq-answer-mark img { height:30px; }
+}
