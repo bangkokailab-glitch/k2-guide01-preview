@@ -86,7 +86,7 @@ body.series-guide.heading-i.layout-a #top .hero h1 {
   top:50%; font-size:clamp(28px,3.1vw,48px); line-height:1.75;
   text-shadow:0 2px 12px rgba(0,0,0,.3);
 }
-/* Guide 3: keep the requested two lines, then split the second at phrase boundaries on mobile. */
+/* Guide 3: keep the two requested lines at the shared Guide type size. */
 body.series-guide.guide-three #top .hero .hero-title-first,
 body.series-guide.guide-three #top .hero .hero-title-rest { display:block; white-space:nowrap; }
 body.series-guide #top .article :is(#section-02,#section-04).scene-chapter::after {
@@ -214,9 +214,8 @@ body.series-guide.guide-faq #top .article .faq-number::before { content:none !im
     background-position:center,var(--series-hero-mobile-position) !important;
   }
   body.series-guide.heading-i.layout-a #top .hero h1 { top:37%; font-size:clamp(25px,6.3vw,36px); letter-spacing:.055em; }
-  body.series-guide.guide-three #top .hero .hero-title-first,
-  body.series-guide.guide-three #top .hero .hero-title-rest > span { display:block; white-space:nowrap; }
-  body.series-guide.guide-three #top .hero h1 { top:34%; line-height:1.65; }
+  body.series-guide.guide-three.heading-i.layout-a #top .hero h1 { width:calc(100% - 16px); }
+  body.series-guide.guide-three #top .hero .hero-title-rest { letter-spacing:-.02em; }
   body.series-guide #top .next-section::before {
     background-image:linear-gradient(180deg,rgba(14,8,5,.58),rgba(14,8,5,.7)),var(--series-next-mobile) !important;
   }
@@ -307,4 +306,8 @@ body.series-guide:is(.guide-two,.guide-three) #top .article
   box-sizing:border-box;
   border:1px solid #d2c6b3;
   pointer-events:none;
+}
+
+@media (max-width:359px) {
+  body.series-guide.guide-three #top .hero .hero-title-rest { letter-spacing:calc((100vw - 366px) / 14); }
 }
