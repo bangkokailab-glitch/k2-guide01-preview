@@ -1,4 +1,4 @@
-/* Restore the approved FAQ chapter artwork and photo sections.
+/* Use the f447a54 chapter layout and artwork with the supplied manuscript.
    Only accommodations for the supplied longer manuscript are local to FAQ. */
 body.series-guide.guide-faq #top .article .faq-introduction { padding-block:72px 48px; }
 body.series-guide.guide-faq #top .article .faq-answer-copy { flex:1 1 auto; min-width:0; }
