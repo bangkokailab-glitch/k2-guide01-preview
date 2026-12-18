@@ -6,7 +6,7 @@ body.series-guide.guide-faq #top .article .faq-answer-copy p + p { margin-top:1.
 body.series-guide.guide-faq #top .article .faq-answer-copy p { text-wrap:wrap; }
 @media(max-width:620px) {
  body.series-guide.guide-faq #top .article .faq-introduction { padding-block:48px 28px; }
- body.series-guide.guide-faq.heading-i.layout-a #top .hero h1 { font-size:clamp(19px,5.2vw,27px); white-space:normal; }
+ body.series-guide.guide-faq.heading-i.layout-a #top .hero h1 { width:calc(100% - 16px); letter-spacing:-.02em; white-space:normal; }
 }
 
 /* Same outlined Didot Italic shapes as Guide chapter numbers. */
