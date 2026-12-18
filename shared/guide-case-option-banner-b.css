@@ -1,0 +1,22 @@
+
+/* Approved B banner, shared by Guide 1 CASE and Guide 2 OPTION only. */
+body.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 h3.k2-banner-b {
+ position:relative;display:block!important;box-sizing:border-box;width:400px;min-width:0;max-width:calc(100% + var(--combined-case-inset,0px)*2);height:96px;
+ margin:0 0 0 calc(-1 * var(--combined-case-inset,0px));padding:0!important;background:#2b2016;color:#fff8ec;border:1px solid #b89c62;
+ line-height:1.5;font-size:25px;transform:none;
+}
+body.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 h3.k2-banner-b::before,
+body.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 h3.k2-banner-b::after {content:none!important;display:none!important}
+body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-english {
+ position:absolute;display:flex;align-items:center;gap:8px;top:11px;left:15px;right:15px;margin:0;padding:0 0 7px;
+ border-bottom:1px solid #c7af784d;color:#c7af78;font:400 17px/1.3 Georgia,serif;letter-spacing:.09em;
+}
+body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-english img {position:static;display:block;flex:0 0 auto;width:auto;height:20px;max-width:none;margin:0;object-fit:contain}
+body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-japanese {position:absolute;display:block;left:15px;right:15px;bottom:13px;margin:0;padding:0;border:0;color:#fff8ec;text-align:right;font:400 25px/1.5 "Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.015em}
+body.series-guide.guide-two.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 h3.k2-banner-b {margin-left:0;max-width:100%}
+@media(max-width:620px){
+ body.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 h3.k2-banner-b {width:calc(100% + var(--combined-case-inset,0px)*2);height:94px}
+ body.series-guide.guide-two.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 h3.k2-banner-b {width:100%}
+ body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-japanese {font-size:23px;left:12px;right:12px}
+ body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-english {left:12px;right:12px}
+}
