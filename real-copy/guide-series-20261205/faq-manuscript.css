@@ -39,3 +39,13 @@ body.guide-faq #next-guide .faq-footer-life-continuation { display:block; }
 @media(max-width:620px) {
  body.guide-faq #next-guide .faq-footer-life-continuation { display:inline; }
 }
+
+/* Give this phone statement the available width without reducing its type size. */
+@media(max-width:620px) {
+ body.guide-faq #next-guide .k2-footer-description > .faq-footer-life-copy {
+  width:calc(100% + 24px); max-width:calc(100vw - 16px); margin-left:-12px; margin-right:-12px;
+  letter-spacing:-.035em; text-wrap:balance;
+ }
+}
+
+body.guide-faq #next-guide .faq-footer-time-word { white-space:nowrap; }
