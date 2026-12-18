@@ -34,3 +34,8 @@ body.guide-faq #next-guide .faq-footer-mobile-break { display:none; }
  body.guide-faq #next-guide .faq-footer-desktop-break { display:none; }
  body.guide-faq #next-guide .faq-footer-mobile-break { display:initial; }
 }
+
+body.guide-faq #next-guide .faq-footer-life-continuation { display:block; }
+@media(max-width:620px) {
+ body.guide-faq #next-guide .faq-footer-life-continuation { display:inline; }
+}
