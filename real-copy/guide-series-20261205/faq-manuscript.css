@@ -49,3 +49,9 @@ body.guide-faq #next-guide .faq-footer-life-continuation { display:block; }
 }
 
 body.guide-faq #next-guide .faq-footer-time-word { white-space:nowrap; }
+
+/* Question labels are Q only; 01–05 belong to chapter headings. */
+body.series-guide.guide-faq #top .article .faq-item { grid-template-columns:38px minmax(0,1fr); }
+@media(max-width:620px) {
+ body.series-guide.guide-faq #top .article .faq-item { grid-template-columns:1fr; }
+}
