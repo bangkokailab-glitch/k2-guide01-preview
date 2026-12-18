@@ -27,3 +27,10 @@ body.series-guide.guide-faq #top .article .scene-chapter :is(.faq-number,.faq-an
 /* FAQ closing copy: explicit breaks and paragraph rhythm on PC and mobile. */
 body.guide-faq #next-guide .k2-footer-description { height:auto; min-height:0; text-wrap:wrap; }
 body.guide-faq #next-guide .k2-footer-description > p + p { margin-top:1em; }
+
+/* Keep the desktop copy; apply the requested alternate breaks on phones. */
+body.guide-faq #next-guide .faq-footer-mobile-break { display:none; }
+@media(max-width:620px) {
+ body.guide-faq #next-guide .faq-footer-desktop-break { display:none; }
+ body.guide-faq #next-guide .faq-footer-mobile-break { display:initial; }
+}
