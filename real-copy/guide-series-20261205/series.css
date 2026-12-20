@@ -318,5 +318,9 @@ body.series-guide:is(.guide-two,.guide-three) #top .article
 }
 
 @media (max-width:359px) {
-  body.series-guide.guide-three #top .hero .hero-title-rest { letter-spacing:calc((100vw - 366px) / 14); }
+  /* Fit the 14-character title line inside the same 8px side margins. */
+  body.series-guide.guide-three #top .hero .hero-title-rest,
+  body.series-guide.guide-faq #top .faq-hero h1::first-line {
+    letter-spacing:calc((100vw - 366px) / 14);
+  }
 }
