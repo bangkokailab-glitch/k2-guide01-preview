@@ -1,5 +1,12 @@
 @charset "UTF-8";
 
+/* These four pages use their own fixed images for the cover and chapters.
+   Do not paint or fetch the earlier page-wide office photo underneath. */
+body.combined-guide.refined-guide::before {
+  content:none;
+  background-image:none;
+}
+
 /* Both guide layouts use the same photograph, fixed layer and framing. */
 body.heading-i.layout-study.layout-a #top .hero {
   position:relative;

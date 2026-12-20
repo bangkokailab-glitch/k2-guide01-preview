@@ -20,7 +20,7 @@
 @import url("../guide01-editorial-20261125/guide01-kawai-update.css?v=20261202-9");
 @import url("../guide01-editorial-20261125/guide01-diagram-gold.css?v=20261202-2");
 @import url("../guide01-editorial-20261125/guide01-design2-diagram.css?v=20261203-2");
-@import url("../guide01-editorial-20261125/guide01-hero-responsive-20261203.css?v=20261220-scroll-1");
+@import url("../guide01-editorial-20261125/guide01-hero-responsive-20261203.css?v=20261220-cover-1");
 @import url("../guide01-editorial-20261125/guide01-combined-20261204.css?v=2");
 @import url("../guide01-editorial-20261125/guide-reading-refinement-20261204.css?v=2");
 
@@ -31,7 +31,8 @@ body.series-guide {
   --series-next-position:center;
 }
 body.series-guide.guide-two {
-  --series-hero-position:center calc(50% + 90px);
+  /* Keep the crop adjustment only while the photo still covers the top. */
+  --series-hero-position:center min(0px, 50% + 90px);
   --series-hero:url('../guide02-editorial-20261127/assets/guide02-hero-v2.jpg');
   --series-hero-mobile:url('assets/g2-hero-mobile-20261205.jpg');
   --series-next:url('../guide03-editorial-20261127/assets/g3-decision-timing.jpg');
