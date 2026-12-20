@@ -36,5 +36,26 @@ body.heading-i.layout-study.layout-a #top .hero::before {
   body.heading-i.layout-study.layout-a #top .hero::before {
     height:calc(118px + clamp(365px,calc(100svh - 360px),480px)) !important;
   }
+  /* Keep the label clear of the title in short landscape windows. */
+  body.heading-i.layout-study.layout-a #top .hero .hero-eyebrow {
+    top:min(50px, calc(27% - 68px));
+  }
   body.heading-i.layout-study.layout-a #top .hero h1 { top:27%; }
+}
+
+/* Let the header scroll away normally. Clip only the part of the logo
+   and menu button passing under translucent mobile browser controls. */
+@media (max-width:900px) {
+  @supports (animation-timeline:view()) and (animation-range:exit) {
+    .site-header :is(.brand-link, .menu-toggle):not(:focus-visible) {
+      animation:guide-header-exit linear forwards;
+      animation-duration:auto;
+      animation-timeline:view(block);
+      animation-range:exit 0% exit 100%;
+    }
+    @keyframes guide-header-exit {
+      from { clip-path:inset(0 -4px 0); }
+      to { clip-path:inset(100% -4px 0); }
+    }
+  }
 }

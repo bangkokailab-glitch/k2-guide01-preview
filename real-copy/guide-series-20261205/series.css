@@ -20,7 +20,7 @@
 @import url("../guide01-editorial-20261125/guide01-kawai-update.css?v=20261202-9");
 @import url("../guide01-editorial-20261125/guide01-diagram-gold.css?v=20261202-2");
 @import url("../guide01-editorial-20261125/guide01-design2-diagram.css?v=20261203-2");
-@import url("../guide01-editorial-20261125/guide01-hero-responsive-20261203.css?v=1");
+@import url("../guide01-editorial-20261125/guide01-hero-responsive-20261203.css?v=20261220-scroll-1");
 @import url("../guide01-editorial-20261125/guide01-combined-20261204.css?v=2");
 @import url("../guide01-editorial-20261125/guide-reading-refinement-20261204.css?v=2");
 
@@ -202,14 +202,13 @@ body.series-guide.guide-faq #top .article .scene-chapter .faq-content h3 { color
 body.series-guide.guide-faq #top .article .scene-chapter .faq-number { color:#d0b67d !important; }
 body.series-guide.guide-faq #top .article .scene-chapter .faq-answer-mark { color:#d0b67d; }
 body.series-guide.guide-faq #top .article .faq-number::before { content:none !important; }
-@media(max-width:900px) and (min-width:621px) {
+@media(max-width:900px) {
   body.series-guide.heading-i.layout-study.layout-a #top .hero::before {
     height:calc(118px + clamp(365px,calc(100svh - 360px),480px)) !important;
   }
 }
 @media(max-width:700px) {
   body.series-guide.heading-i.layout-study.layout-a #top .hero::before {
-    height:443px !important;
     background-image:linear-gradient(180deg,rgba(14,8,5,.42),rgba(14,8,5,.5)),var(--series-hero-mobile) !important;
     background-position:center,var(--series-hero-mobile-position) !important;
   }
@@ -220,7 +219,17 @@ body.series-guide.guide-faq #top .article .faq-number::before { content:none !im
     background-image:linear-gradient(180deg,rgba(14,8,5,.58),rgba(14,8,5,.7)),var(--series-next-mobile) !important;
   }
 }
+/* The FAQ photo has a thin strip of ceiling at its upper edge. Anchor
+   the desk and crop the ceiling even after the header scrolls away. */
+@media(max-width:900px) {
+  body.series-guide.guide-faq.heading-i.layout-study.layout-a #top .faq-hero::before {
+    background-size:cover,auto 106% !important;
+    background-position-y:center,bottom !important;
+  }
+}
 @media(max-width:620px) {
+  /* Match the 360px hero and 83px header only at the phone breakpoint. */
+  body.series-guide.heading-i.layout-study.layout-a #top .hero::before { height:443px !important; }
   body.series-guide #top .article :is(.photo,.photo-board) { margin:28px 0; }
   body.series-guide #top .article .photo-board,
   body.series-guide #top .article .photo-board--trio-right { grid-template-columns:1fr; gap:14px; }
