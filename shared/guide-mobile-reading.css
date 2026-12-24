@@ -15,7 +15,12 @@
     -webkit-text-stroke:0;
     line-break:strict;
     word-break:normal;
-    text-wrap:pretty;
+  }
+  /* Fill the reading column on mobile Safari without balancing whole paragraphs. */
+  body.refined-guide #top .article .chapter p:where(:not(.guide-closing,.series-closing,.series-closing p)) {
+    text-wrap:wrap;
+    text-align:justify;
+    text-align-last:start;
   }
   .guide-phrase { white-space:nowrap; }
   #case-02 .case-flow p br { display:none; }
@@ -57,11 +62,6 @@
     margin-inline:auto;
     width:100%;
     max-width:100%;
-  }
-  body.refined-guide:not(.series-guide) #top .article :is(#section-04,#section-05) p:not(.guide-closing) {
-    text-wrap:wrap;
-    text-align:justify;
-    text-align-last:start;
   }
 
   body.refined-guide #top .article #section-05 .guide-closing {
