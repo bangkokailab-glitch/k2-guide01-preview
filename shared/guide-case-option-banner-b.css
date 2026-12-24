@@ -20,3 +20,20 @@ body.series-guide.guide-two.heading-i.layout-study.layout-a.brand-study--a.combi
  body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-japanese {font-size:23px;left:12px;right:12px}
  body.combined-guide #top .article #section-03 .k2-banner-b .k2-banner-english {left:12px;right:12px}
 }
+
+/* Keep OPTION 02 in two separate rows, even if the Japanese title wraps. */
+@media (max-width:359px) {
+  body.series-guide.guide-two.heading-i.layout-study.layout-a.brand-study--a.combined-guide #top .article #section-03 #case-02 h3.k2-banner-b {
+    height:auto;
+    min-height:94px;
+  }
+  body.guide-two #top .article #section-03 #case-02 .k2-banner-english {
+    position:static;
+    margin:11px 12px 0;
+  }
+  body.guide-two #top .article #section-03 #case-02 .k2-banner-japanese {
+    position:static;
+    margin:3px 12px 13px;
+    font-size:min(23px,6.95vw);
+  }
+}
