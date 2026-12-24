@@ -1,0 +1,132 @@
+/* Shared only by Guides 1–3. Keep the profile's phone reading measure. */
+@media (max-width:620px) {
+  body.refined-guide {
+    --guide-body-size:16px;
+    --guide-body-weight:400;
+    --guide-paragraph-gap:16px;
+  }
+
+  body.refined-guide #top .article .chapter p:where(:not(.guide-closing,.series-closing,.series-closing p)),
+  #next-guide .k2-footer-inner > .k2-footer-user-paragraphs {
+    font-size:var(--guide-body-size);
+    font-weight:var(--guide-body-weight);
+    line-height:1.8;
+    letter-spacing:.005em;
+    -webkit-text-stroke:0;
+    line-break:strict;
+    word-break:normal;
+    text-wrap:pretty;
+  }
+  .guide-phrase { white-space:nowrap; }
+  #case-02 .case-flow p br { display:none; }
+  body.refined-guide #top .article .chapter p strong.guide-thought {
+    font-size:inherit;
+    font-weight:700;
+    -webkit-text-stroke:0;
+  }
+  body.refined-guide #top .article .prose p:has(+ p:not(.guide-closing)),
+  body.refined-guide #top .article #section-04 .chapter-four-lead:has(+ .prose),
+  body.refined-guide #top .article #section-04 .chapter-four-lead:has(+ .prose) > p,
+  body.guide-three #top .article #section-03 > .prose:has(+ .prose) {
+    margin-bottom:var(--guide-paragraph-gap);
+  }
+  #next-guide .k2-footer-inner > .k2-footer-user-paragraphs {
+    width:calc(100% + 16px);
+    margin-inline:-8px;
+  }
+  #next-guide .k2-footer-user-paragraphs > p {
+    text-wrap:balance;
+    line-break:strict;
+  }
+  #next-guide .k2-footer-user-paragraphs > p + p { margin-top:var(--guide-paragraph-gap); }
+  body.guide-two #next-guide .k2-footer-user-paragraphs br { display:none; }
+
+  /* Guide 1. Align both photos with the reading column and its text edges. */
+  body.refined-guide:not(.series-guide) #top .article :is(#section-04,#section-05) .kawai-photo {
+    box-sizing:border-box;
+    width:100%;
+    max-width:100%;
+    margin-inline:auto;
+    inset-inline:auto;
+    float:none;
+    transform:none;
+  }
+  body.refined-guide:not(.series-guide) #top .article :is(#section-04,#section-05) .kawai-photo img {
+    left:0;
+    right:0;
+    margin-inline:auto;
+    width:100%;
+    max-width:100%;
+  }
+  body.refined-guide:not(.series-guide) #top .article :is(#section-04,#section-05) p:not(.guide-closing) {
+    text-wrap:wrap;
+    text-align:justify;
+    text-align-last:start;
+  }
+
+  body.refined-guide #top .article #section-05 .guide-closing {
+    font-size:min(22px,5.85vw);
+  }
+
+  /* Guide 2. The section already has bottom padding. Use the real one-line title height. */
+  body.guide-two #top .article #section-03 #case-03 { margin-bottom:0; }
+  body.guide-two #next-guide .k2-footer-inner > .k2-footer-title { height:auto; min-height:0; }
+  body.guide-two #next-guide .k2-footer-user-paragraphs { margin-top:14px; }
+
+  /* Guide 3. Keep the two title lines, including on 320px phones. */
+  body.series-guide.guide-three.heading-i.layout-a #top .hero h1 {
+    width:calc(100% - 40px);
+    font-size:min(5.75vw,32px);
+    letter-spacing:.025em;
+  }
+  body.series-guide.guide-three #top .hero .hero-title-rest { letter-spacing:inherit; }
+  body.guide-three #top .article #section-02 {
+    --guide-scene-shade:linear-gradient(180deg,rgba(14,8,5,.75),rgba(14,8,5,.8));
+  }
+
+  /* Match Media and the profile. Use the existing logo link and navigation. */
+  .guide-footer {
+    padding:30px 0 22px;
+    background:#000;
+    color:#ede2d1;
+    font:400 15px var(--ikeda-body-font);
+  }
+  .guide-footer :is(.footer-top,.footer-bottom) { width:calc(100% - 40px); }
+  .guide-footer .footer-top { align-items:center; padding:0 0 22px; gap:20px; }
+  .guide-footer .footer-brand-link { display:block; width:245px; margin-inline:auto; line-height:0; }
+  .guide-footer .footer-brand-link img { display:block; width:100%; height:auto; }
+  .guide-footer .footer-top nav { gap:12px; justify-items:center; }
+  .guide-footer .footer-top nav span { font-size:17px; line-height:1.35; font-weight:400; }
+  .guide-footer .footer-top nav a {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    min-height:44px;
+    gap:4px;
+  }
+  .guide-footer .footer-top nav small {
+    margin:0;
+    font-size:11px;
+    line-height:1.5;
+    color:#aaa297;
+  }
+  .guide-footer .footer-bottom {
+    padding:18px 0 0;
+    border-top-color:#a3845855;
+    color:#d2c4af;
+    font-size:15px;
+    line-height:1.8;
+  }
+  .guide-footer .footer-bottom nav { grid-template-columns:1fr; justify-items:center; gap:12px 24px; }
+  .guide-footer .footer-bottom p {
+    width:fit-content;
+    margin:18px auto 0;
+    font:400 15px/1.5 Georgia,serif;
+    letter-spacing:.03em;
+    color:#c5b69e;
+  }
+}
+@media (min-width:601px) and (max-width:620px) {
+  .guide-footer .footer-top nav { grid-template-columns:repeat(3,minmax(0,1fr)); max-width:528px; }
+}
