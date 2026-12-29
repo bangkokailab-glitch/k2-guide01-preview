@@ -47,16 +47,14 @@ body.guide-three #section-02 .guide-founder-link:is(:hover,:focus-visible) {
     line-break:strict;
     word-break:normal;
   }
-  /* Fill the reading column on mobile Safari without balancing whole paragraphs. */
+  /* Keep natural spacing before protected sentence endings. */
   body.refined-guide #top .article .chapter p:where(:not(.guide-closing,.series-closing,.series-closing p)) {
     text-wrap:wrap;
-    text-align:justify;
-    text-align-last:start;
+    text-align:start;
   }
   #next-guide .guide-phrase { white-space:nowrap; }
   #case-02 .case-flow p br { display:none; }
   body.refined-guide #top .article .chapter p strong.guide-thought {
-    font-size:inherit;
     font-weight:700;
     -webkit-text-stroke:0;
   }
