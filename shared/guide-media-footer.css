@@ -1,0 +1,100 @@
+/* Guides 1–3 use the Media footer frame and navigation breakpoints.
+   The photographic call to action above this footer has its own styles. */
+.guide-footer {
+  padding: 36px 0 22px;
+  background: #000;
+  color: #ede2d1;
+  font: 400 15px "Hiragino Kaku Gothic ProN", "Yu Gothic", Arial, sans-serif;
+}
+body.refined-guide .guide-footer nav :is(a, small) {
+  font-family: inherit;
+}
+.guide-footer :is(.footer-top, .footer-bottom) {
+  width: min(1000px, 100% - 48px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.guide-footer .footer-top {
+  padding: 0 0 22px;
+  gap: 35px;
+}
+.guide-footer .footer-brand-link {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  line-height: 0;
+}
+.guide-footer .footer-brand-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.guide-footer .footer-top nav {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: min(528px, 100%);
+  place-items: center;
+  gap: 24px;
+}
+.guide-footer .footer-top nav span {
+  font-size: 17px;
+  line-height: 1.35;
+}
+.guide-footer .footer-top nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 48px;
+  text-align: center;
+}
+.guide-footer .footer-top nav small {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #aaa297;
+}
+/* The Guide markup places navigation before the copyright. */
+.guide-footer .footer-bottom {
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  padding: 18px 0 0;
+  gap: 24px;
+  border-top: 1px solid #a3845855;
+  color: #d2c4af;
+  font-size: 15px;
+  line-height: 1.8;
+}
+.guide-footer .footer-bottom nav { gap: 16px 24px; }
+.guide-footer .footer-bottom p {
+  margin: 0;
+  font: 400 15px/1.5 Georgia, serif;
+  letter-spacing: .03em;
+  color: #c5b69e;
+}
+@media (max-width: 1100px) {
+  .guide-footer .footer-top { flex-direction: column; gap: 18px; }
+}
+@media (max-width: 900px) {
+  .guide-footer { padding-top: 30px; }
+  .guide-footer .footer-top { gap: 20px; }
+  .guide-footer .footer-brand-link { width: 245px; }
+  .guide-footer .footer-bottom { flex-direction: column; gap: 18px; }
+  .guide-footer .footer-bottom nav {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    justify-items: center;
+    gap: 12px 24px;
+  }
+}
+@media (max-width: 767px) {
+  .guide-footer :is(.footer-top, .footer-bottom) { width: calc(100% - 40px); }
+  .guide-footer .footer-top nav { gap: 12px; }
+  .guide-footer .footer-top nav a { min-height: 44px; }
+}
+@media (max-width: 600px) {
+  .guide-footer .footer-top nav { width: 100%; grid-template-columns: 1fr; }
+}
